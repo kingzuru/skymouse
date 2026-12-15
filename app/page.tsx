@@ -40,7 +40,7 @@ export default function HomePage() {
         primaryAction={{ href: '/products', label: 'Explore Our Products', variant: 'accent' }}
         secondaryAction={{ href: '/opportunities', label: 'Work With Us' }}
       >
-        <BotswanaPhoto photo="cbd" priority dark />
+        <BotswanaPhoto photo="softwareTeam" priority dark />
       </PageHero>
 
       <Section>

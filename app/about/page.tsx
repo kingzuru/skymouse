@@ -22,7 +22,7 @@ export default function AboutPage() {
         primaryAction={{ href: '/projects', label: 'See our work' }}
         secondaryAction={{ href: '/opportunities', label: 'Work with us' }}
       >
-        <BotswanaPhoto photo="mainMall" priority />
+        <BotswanaPhoto photo="advisoryMeeting" priority />
       </PageHero>
       <Section muted>
         <SectionHeading title="Our history and direction" />
