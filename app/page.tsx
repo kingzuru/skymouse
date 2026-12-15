@@ -36,7 +36,7 @@ export default function HomePage() {
         primaryAction={{ href: '/products', label: 'Explore Our Products', variant: 'accent' }}
         secondaryAction={{ href: '/opportunities', label: 'Work With Us' }}
       >
-        <Card className="bg-forest-deep p-6 text-white sm:p-8">
+        <Card tone="dark" className="p-6 sm:p-8">
           <h2 className="text-2xl font-semibold">Technology for businesses and institutions</h2>
           <p className="mt-4 text-base leading-7 text-white/80">
             We develop digital products and enterprise solutions that help organisations operate, grow

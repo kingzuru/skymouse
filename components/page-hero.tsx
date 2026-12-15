@@ -40,7 +40,7 @@ export function PageHero({
   return (
     <Section
       paddingClassName={compact ? 'py-12 sm:py-16' : undefined}
-      className={dark ? 'relative overflow-hidden bg-forest-deep text-white' : 'relative overflow-hidden bg-white'}
+      className={dark ? 'relative overflow-hidden !bg-forest-deep text-white' : 'relative overflow-hidden bg-white'}
       muted={false}
     >
       <InstitutionalGrid className={dark ? 'opacity-100' : 'opacity-80'} />
