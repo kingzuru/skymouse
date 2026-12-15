@@ -9,13 +9,29 @@ import { SectionHeading } from '@/components/section-heading';
 import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Solutions',
+  title: 'Services',
   description:
     'Governance technology, enterprise systems, digital platforms and managed open-source infrastructure from Skymouse.',
   path: '/solutions',
 });
 
 const solutionAreas = [
+  {
+    title: 'Technology Consulting',
+    problem:
+      'Teams planning a major technology change need a clear view of what to retain, integrate or replace.',
+    approach:
+      'We assess the operating environment, clarify requirements and develop an architecture and delivery plan.',
+    result:
+      'Decision-makers can choose a practical next step with a clear view of delivery and support responsibilities.',
+    capabilities: [
+      'Discovery and requirements definition',
+      'Technology and hosting options',
+      'System architecture and integration planning',
+      'Implementation and operational readiness',
+    ],
+    action: 'Discuss technology consulting',
+  },
   {
     title: 'Governance technology',
     problem:
@@ -35,7 +51,7 @@ const solutionAreas = [
     action: 'Discuss governance platforms',
   },
   {
-    title: 'Enterprise application development',
+    title: 'Enterprise Software',
     problem:
       'Generic off-the-shelf tools often fail when an organisation’s workflows, controls or reporting needs are specific.',
     approach:
@@ -71,7 +87,7 @@ const solutionAreas = [
     action: 'Talk about public-sector systems',
   },
   {
-    title: 'Websites and digital platforms',
+    title: 'Digital Transformation',
     problem:
       'A serious institutional website must serve as a publishing platform, service channel and public record without becoming difficult to maintain.',
     approach:
@@ -79,6 +95,7 @@ const solutionAreas = [
     result:
       'The institution has a dependable public-facing platform that can grow without losing control.',
     capabilities: [
+      'Process redesign and workflow digitisation',
       'Corporate and institutional websites',
       'Property and portfolio platforms',
       'Research and knowledge portals',
@@ -107,7 +124,7 @@ const solutionAreas = [
     action: 'Discuss managed infrastructure',
   },
   {
-    title: 'Data, reporting and integration',
+    title: 'Business Intelligence',
     problem:
       'Institutions often have valuable data trapped across spreadsheets, legacy databases and departmental applications.',
     approach:
@@ -130,7 +147,7 @@ export default function SolutionsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Solutions"
+        eyebrow="Services"
         title="Technology designed around the way institutions actually work."
         description="Skymouse helps organisations replace fragmented processes, manual controls and disconnected tools with digital systems that improve visibility, accountability and execution."
         primaryAction={{ href: '/contact', label: 'Discuss your requirements' }}

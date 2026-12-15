@@ -58,12 +58,12 @@ export function SiteHeader() {
   return (
     <header className="sticky top-8 z-40 border-b border-border bg-white">
       <Container className="flex min-h-[74px] items-center py-3.5">
-        <div className="flex items-center justify-between gap-4">
+        <div className="flex w-full items-center justify-between gap-4">
           <BrandLogo variant="horizontal" href="/" />
 
-          <nav className="hidden items-center gap-12 xl:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-6 xl:flex 2xl:gap-8" aria-label="Primary">
             {navigation.map((item) => (
-              <NavLink key={item.href} href={item.href} label={item.label} active={pathname === item.href} />
+              <NavLink key={item.href} href={item.href} label={item.label} active={pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href + '/'))} />
             ))}
           </nav>
 
@@ -93,7 +93,7 @@ export function SiteHeader() {
                     key={item.href}
                     href={item.href}
                     label={item.label}
-                    active={pathname === item.href}
+                    active={pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href + '/'))}
                     onNavigate={() => setMobileOpen(false)}
                   />
                 ))}

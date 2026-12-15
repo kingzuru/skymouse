@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 import { Container } from '@/components/container';
+import { contactLinks, siteConfig } from '@/lib/site';
 
 function Icon({ children }: { children: ReactNode }) {
   return <span className="inline-flex h-4 w-4 shrink-0 items-center justify-center">{children}</span>;
@@ -12,13 +13,13 @@ export function TopContactBar() {
       <Container className="flex h-8 items-center justify-between gap-4 overflow-hidden text-[12px]">
         <div className="hidden min-w-0 items-center gap-3 md:flex">
           <span className="hidden truncate text-xs font-medium tracking-[0.18em] text-white/80 lg:block">
-            Digital Systems. Real Impact.
+            {siteConfig.footerStatement}
           </span>
         </div>
 
         <div className="flex min-w-0 items-center gap-2 text-xs font-medium sm:gap-3">
           <a
-            href="tel:+26772233189"
+            href={contactLinks.phone}
             aria-label="Call Skymouse at +267 7223 3189"
             className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
@@ -32,7 +33,7 @@ export function TopContactBar() {
           </a>
           <span className="h-3 w-px bg-white/20" />
           <a
-            href="mailto:info@skymouse.co.bw"
+            href={contactLinks.email}
             aria-label="Email Skymouse at info@skymouse.co.bw"
             className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
@@ -46,7 +47,7 @@ export function TopContactBar() {
           </a>
           <span className="h-3 w-px bg-white/20" />
           <a
-            href="https://www.linkedin.com/company/skymouse/"
+            href={siteConfig.linkedin}
             target="_blank"
             rel="noreferrer"
             aria-label="Skymouse on LinkedIn"

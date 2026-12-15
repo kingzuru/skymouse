@@ -1,16 +1,3 @@
-export type ProductEntry = {
-  slug: string;
-  title: string;
-  label: string;
-  summary: string;
-  overview: string;
-  problems: string[];
-  capabilities: string[];
-  audience: string[];
-  principle: string;
-  callToAction: string;
-};
-
 export type ProjectEntry = {
   slug: string;
   title: string;
@@ -20,83 +7,8 @@ export type ProjectEntry = {
   intervention: string;
   deliveryType: string;
   outcome: string;
-  publishNote?: string;
+  outcomeLabel?: string;
 };
-
-export const products: ProductEntry[] = [
-  {
-    slug: 'konvox-digital-boards',
-    title: 'Konvox Digital Boards',
-    label: 'Lead product',
-    summary: 'A digital governance workspace for boards, committees and executive structures.',
-    overview:
-      'Konvox brings the full governance cycle into one controlled environment. It helps secretariats prepare meetings, distribute board packs, manage access, record decisions, track actions and preserve an auditable institutional record.',
-    problems: [
-      'Board packs distributed through insecure or fragmented channels',
-      'Meeting records scattered across email, drives and personal devices',
-      'Resolutions and action items that are difficult to track',
-      'Limited visibility into meeting readiness and governance obligations',
-      'Weak institutional memory when officers or directors change',
-      'Manual voting, declarations and approval processes',
-    ],
-    capabilities: [
-      'Boards and committee structures',
-      'Members, roles and controlled access',
-      'Meeting calendars and agendas',
-      'Board-pack preparation and distribution',
-      'Document versioning and secure files',
-      'Annotations and director notes',
-      'Resolutions and decision registers',
-      'Action tracking and accountability',
-      'Voting and approval workflows',
-      'Conflict-of-interest declarations',
-      'Governance dashboards and audit history',
-    ],
-    audience: [
-      'Boards of directors',
-      'Board secretariats',
-      'Committees and councils',
-      'State-owned enterprises',
-      'Regulators and statutory bodies',
-      'Pension funds, associations and professional institutions',
-    ],
-    principle:
-      'Konvox is being developed as more than a meeting portal. Its long-term purpose is to help an institution answer a more important question: are we governing properly, and can we prove it?',
-    callToAction: 'Request a Konvox demonstration',
-  },
-  {
-    slug: 'digital-signing-and-approval',
-    title: 'Digital signing and approval',
-    label: 'Workflow capability',
-    summary: 'Secure digital signatures and approval workflows built around open technology.',
-    overview:
-      'Skymouse is developing a managed digital-signing capability that organisations can deploy without making their entire approval process dependent on a closed global vendor. The platform is intended to support document preparation, signature requests, approval trails, templates and secure retention.',
-    problems: [
-      'Approval work that depends on fragmented email chains',
-      'Difficulty proving where a document sits in the signing process',
-      'Unnecessary dependence on closed proprietary platforms',
-    ],
-    capabilities: [
-      'Electronic signature requests',
-      'Multi-party signing workflows',
-      'Reusable templates',
-      'Approval sequencing',
-      'Document status tracking',
-      'Completion certificates and audit trails',
-      'Organisational branding',
-      'Integration with governance and business platforms',
-      'Managed hosting and support',
-    ],
-    audience: [
-      'Boards and governance offices',
-      'Operational approval teams',
-      'Institutions modernising document workflows',
-    ],
-    principle:
-      'Digital signing should be part of the organisation’s operating workflow, not an isolated subscription that owns the relationship with its documents.',
-    callToAction: 'Discuss digital approvals',
-  },
-];
 
 export const projects: ProjectEntry[] = [
   {
@@ -158,6 +70,24 @@ export const projects: ProjectEntry[] = [
       'Konvox gives institutions a governed workspace for boards and committees and a clearer basis for accountability.',
   },
   {
+    slug: 'kwikslip-business-management',
+    title: 'Kwikslip Business Management',
+    sector: 'Small business operations',
+    summary:
+      'An owned product in development to make quoting, invoicing and payment follow-up easier for small businesses.',
+    contribution: [
+      'Product design for Botswana small businesses',
+      'Customer, quotation and invoicing workflows',
+      'Receipts, statements and outstanding balances',
+    ],
+    intervention:
+      'Bring basic billing and payment follow-up into one workflow for teams that currently manage them across several tools.',
+    deliveryType: 'Owned product development',
+    outcomeLabel: 'Current stage',
+    outcome:
+      'Skymouse is developing the core business workflows around managing customers, issuing documents and tracking payment.',
+  },
+  {
     slug: 'municipal-revenue-and-billing-support',
     title: 'Municipal Revenue and Billing Support',
     sector: 'Local government',
@@ -193,12 +123,13 @@ export const projects: ProjectEntry[] = [
     intervention:
       'Create a platform approach for governance, performance monitoring, reporting and institutional oversight.',
     deliveryType: 'Platform strategy and implementation planning',
+    outcomeLabel: 'Current stage',
     outcome:
-      'Only publish the client name, detailed scope or screenshots once approved for public reference.',
-    publishNote:
-      'Only publish the client name, detailed scope or screenshots once approved for public reference.',
+      'The engagement is in system design. Work to date has focused on requirements, governance and performance workflows, and the proposed architecture.'
   },
 ];
+
+export const featuredProjects = projects.slice(0, 3);
 
 export function getProjectBySlug(slug: string) {
   return projects.find((project) => project.slug === slug);

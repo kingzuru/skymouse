@@ -15,7 +15,7 @@ type ButtonProps = {
 const variantClasses: Record<ButtonVariant, string> = {
   primary: 'bg-green text-white hover:bg-forest focus-visible:ring-green',
   secondary: 'border border-forest bg-transparent text-forest hover:bg-surface-green focus-visible:ring-green',
-  accent: 'bg-orange text-white hover:bg-[#c95f10] focus-visible:ring-gold',
+  accent: 'bg-orange text-[#111827] hover:bg-[#dc6812] focus-visible:ring-gold',
 };
 
 export function Button({ href, children, variant = 'primary', className = '', external = false, onClick }: ButtonProps) {

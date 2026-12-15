@@ -1,52 +1,21 @@
 import Link from 'next/link';
 
 import { Card } from '@/components/card';
-import { CardMedia } from '@/components/card-media';
+import type { ProjectEntry } from '@/lib/portfolio';
 
-type ProjectCardProps = {
-  title: string;
-  description: string;
-  sector: string;
-  href?: string;
-  imageSrc?: string;
-  imageAlt?: string;
-  imagePosition?: string;
-  imagePriority?: boolean;
-};
-
-export function ProjectCard({
-  title,
-  description,
-  sector,
-  href,
-  imageSrc,
-  imageAlt,
-  imagePosition,
-  imagePriority,
-}: ProjectCardProps) {
-  const content = (
-    <Card className="p-6 transition hover:-translate-y-0.5 hover:border-green">
-      <CardMedia
-        imageSrc={imageSrc}
-        imageAlt={imageAlt}
-        imagePosition={imagePosition}
-        imagePriority={imagePriority}
-        tone="light"
-        className="aspect-[16/10]"
-      />
-      <p className="mt-5 text-xs font-semibold uppercase tracking-[0.22em] text-green">{sector}</p>
-      <h3 className="mt-3 text-lg font-semibold text-ink">{title}</h3>
-      <p className="mt-2 text-sm leading-6 text-muted">{description}</p>
+export function ProjectCard({ project }: { project: ProjectEntry }) {
+  return (
+    <Card className="flex h-full flex-col p-6">
+      <p className="text-sm font-semibold text-green">{project.sector}</p>
+      <h3 className="mt-3 text-lg font-semibold text-ink">{project.title}</h3>
+      <p className="mt-2 text-sm leading-6 text-muted">{project.summary}</p>
+      <Link
+        href={`/projects/${project.slug}`}
+        aria-label={`Read the ${project.title} case study`}
+        className="mt-auto self-start pt-5 text-sm font-semibold text-green underline underline-offset-4"
+      >
+        Read case study
+      </Link>
     </Card>
   );
-
-  if (href) {
-    return (
-      <Link href={href} className="block no-underline">
-        {content}
-      </Link>
-    );
-  }
-
-  return content;
 }

@@ -5,6 +5,8 @@ import { CTASection } from '@/components/cta-section';
 import { CircuitMotif } from '@/components/circuit-motif';
 import { BrandLogo } from '@/components/brand-logo';
 import { PageHero } from '@/components/page-hero';
+import { projects } from '@/lib/portfolio';
+import { products } from '@/lib/products';
 import { ProjectCard } from '@/components/project-card';
 import { Section } from '@/components/section';
 import { SectionHeading } from '@/components/section-heading';
@@ -70,8 +72,8 @@ export default function StyleGuidePage() {
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <SolutionCard title="Governance technology" description="A structured capability card for institutional solutions." index="01" />
-          <ProductCard title="Konvox Digital Boards" description="A product-led surface with stronger contrast and dark treatment." />
-          <ProjectCard title="RAMDDA Platform" description="Evidence-led project framing with sector context." sector="Research and higher education" />
+          <ProductCard product={products[0]} />
+          <ProjectCard project={projects[0]} />
           <InsightCard title="Governance needs a system of record" description="Editorial card for long-form insights and thought leadership." meta="Insight" />
         </div>
       </Section>
