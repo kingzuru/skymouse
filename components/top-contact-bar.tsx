@@ -20,7 +20,7 @@ export function TopContactBar() {
         <div className="flex min-w-0 items-center gap-2 text-xs font-medium sm:gap-3">
           <a
             href={contactLinks.phone}
-            aria-label="Call Skymouse at +267 7223 3189"
+            aria-label={`Call Skymouse at ${siteConfig.phone}`}
             className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
             <Icon>
@@ -28,13 +28,13 @@ export function TopContactBar() {
                 <path d="M5.1 2.5h2.2c.4 0 .8.3.9.7l.8 3.4c.1.4 0 .8-.3 1.1L7.4 9c.9 1.8 2.4 3.3 4.2 4.2l1.3-1.4c.3-.3.7-.4 1.1-.3l3.4.8c.4.1.7.5.7.9v2.2c0 .5-.4.9-.9 1-8.2.7-14.7-5.9-14-14 .1-.5.5-.9 1-.9Z" />
               </svg>
             </Icon>
-            <span className="hidden sm:inline">+267 7223 3189</span>
+            <span className="hidden sm:inline">{siteConfig.phone}</span>
             <span className="sm:hidden">Tel</span>
           </a>
           <span className="h-3 w-px bg-white/20" />
           <a
             href={contactLinks.email}
-            aria-label="Email Skymouse at info@skymouse.co.bw"
+            aria-label={`Email Skymouse at ${siteConfig.email}`}
             className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
             <Icon>
@@ -42,7 +42,7 @@ export function TopContactBar() {
                 <path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h11A1.5 1.5 0 0 1 17 4.5v11A1.5 1.5 0 0 1 15.5 17h-11A1.5 1.5 0 0 1 3 15.5v-11Zm2 .25v1.9l4.8 3.4 4.8-3.4v-1.9H5Zm9.6 3.2-4.2 3-4.2-3V15h8.4V7.95Z" />
               </svg>
             </Icon>
-            <span className="hidden sm:inline">info@skymouse.co.bw</span>
+            <span className="hidden sm:inline">{siteConfig.email}</span>
             <span className="sm:hidden">Email</span>
           </a>
           <span className="h-3 w-px bg-white/20" />

@@ -1,5 +1,8 @@
+import { Suspense } from 'react';
+
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
+import { ContactEnquiryForm } from '@/components/contact-enquiry-form';
 import { PageHero } from '@/components/page-hero';
 import { Section } from '@/components/section';
 import { createPageMetadata } from '@/lib/metadata';
@@ -7,7 +10,7 @@ import { contactLinks, siteConfig } from '@/lib/site';
 
 export const metadata = createPageMetadata({
   title: 'Contact',
-  description: 'Contact Skymouse about a project, book a Konvox demo or enquire about Kwikslip.',
+  description: 'Contact Skymouse about AI readiness, a technology project, Konvox or Kwikslip.',
   path: '/contact',
 });
 
@@ -18,32 +21,35 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Talk to Skymouse"
         description="Tell us what you want to improve, who the system is for and what a successful outcome would look like."
-        primaryAction={{ href: contactLinks.businessEnquiry, label: 'Email a business enquiry' }}
+        primaryAction={{ href: '#enquiry', label: 'Make an enquiry' }}
         secondaryAction={{ href: contactLinks.konvoxDemo, label: 'Book a Konvox Demo' }}
+        compact
       />
-      <Section muted>
-        <div className="grid gap-5 md:grid-cols-2">
-          <Card className="p-6 sm:p-8">
-            <h2 className="text-xl font-semibold text-ink">Business enquiries</h2>
-            <p className="mt-3 text-sm leading-6 text-muted">
-              For enterprise software, digital transformation, business intelligence or technology consulting.
-            </p>
-            <address className="mt-5 space-y-2 text-sm not-italic">
-              <p>{siteConfig.location}</p>
-              <p><a className="text-green underline" href={contactLinks.email}>{siteConfig.email}</a></p>
-              <p><a className="text-green underline" href={contactLinks.phone}>+267 7223 3189</a></p>
-            </address>
+      <Section muted id="enquiry" className="scroll-mt-28">
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
+          <Card className="p-5 sm:p-8">
+            <h2 className="text-2xl font-semibold">Enquiry form</h2>
+            <Suspense fallback={null}>
+              <ContactEnquiryForm />
+            </Suspense>
           </Card>
-          <Card className="p-6 sm:p-8">
-            <h2 className="text-xl font-semibold text-ink">Product enquiries</h2>
-            <p className="mt-3 text-sm leading-6 text-muted">
-              Use the Konvox booking page to request a demo, or email us with a product question.
-            </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <Button href={contactLinks.konvoxEnquiry} variant="secondary">Email about a Konvox demo</Button>
-              <Button href={contactLinks.kwikslipEnquiry} variant="secondary">Ask about Kwikslip</Button>
-            </div>
-          </Card>
+          <div className="grid content-start gap-5">
+            <Card className="p-5 sm:p-7">
+              <h2 className="text-xl font-semibold">Contact details</h2>
+              <address className="mt-4 space-y-2 text-sm not-italic">
+                <p>{siteConfig.location}</p>
+                <p><a className="text-forest underline" href={contactLinks.email}>{siteConfig.email}</a></p>
+                <p><a className="text-forest underline" href={contactLinks.phone}>{siteConfig.phone}</a></p>
+              </address>
+            </Card>
+            <Card className="p-5 sm:p-7">
+              <h2 className="text-xl font-semibold">Product enquiries</h2>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <Button href={contactLinks.konvoxEnquiry} variant="secondary">Email about a Konvox demo</Button>
+                <Button href={contactLinks.kwikslipEnquiry} variant="secondary">Ask about Kwikslip</Button>
+              </div>
+            </Card>
+          </div>
         </div>
       </Section>
     </>

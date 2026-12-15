@@ -2,23 +2,46 @@ import Link from 'next/link';
 
 import { BrandLogo } from '@/components/brand-logo';
 import { Container } from '@/components/container';
-import { navigation, siteConfig } from '@/lib/site';
+import { advisoryPath, assessmentEnquiryPath, contactLinks, navigation, siteConfig } from '@/lib/site';
+
+const footerLink = 'w-fit hover:text-forest hover:underline';
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-muted">
-      <Container className="grid gap-8 py-10 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-        <div>
-          <BrandLogo variant="full" />
-          <p className="mt-3 text-sm text-ink">{siteConfig.location}</p>
+      <Container className="py-10">
+        <div className="grid gap-8 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.1fr)_minmax(0,1fr)]">
+          <div>
+            <BrandLogo variant="full" />
+            <p className="mt-3 text-sm font-semibold">{siteConfig.name}</p>
+            <address className="mt-2 grid gap-2 text-sm not-italic text-muted">
+              <span>{siteConfig.location}</span>
+              <a href={contactLinks.email} className={footerLink}>{siteConfig.email}</a>
+              <a href={contactLinks.phone} className={footerLink}>{siteConfig.phone}</a>
+            </address>
+          </div>
+          <nav className="grid content-start gap-3" aria-label="Explore Skymouse">
+            <h2 className="text-sm font-semibold">Explore</h2>
+            <ul className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-muted">
+              {navigation.filter(({ href }) => href !== '/').map(({ href, label }) => (
+                <li key={href}><Link href={href} className={footerLink}>{label}</Link></li>
+              ))}
+            </ul>
+          </nav>
+          <nav className="grid content-start gap-3" aria-label="Advisory and products">
+            <h2 className="text-sm font-semibold">Advisory and products</h2>
+            <ul className="grid gap-2 text-sm text-muted">
+              <li><Link href={advisoryPath} className={footerLink}>AI &amp; Digital Transformation Advisory</Link></li>
+              <li><Link href={assessmentEnquiryPath} className={footerLink}>Enquire about the assessment</Link></li>
+              <li><Link href="/products/konvox" className={footerLink}>Konvox Digital Boards</Link></li>
+              <li><Link href="/products/kwikslip" className={footerLink}>Kwikslip</Link></li>
+            </ul>
+          </nav>
         </div>
-        <nav className="flex flex-wrap items-start gap-x-5 gap-y-3 self-center text-sm font-medium text-ink" aria-label="Footer">
-          {navigation.filter(({ href }) => href !== '/').map(({ href, label }) => (
-            <Link key={href} href={href} className="hover:text-green hover:underline">{label}</Link>
-          ))}
-          <Link href="/privacy" className="hover:text-green hover:underline">Privacy</Link>
-          <a href={siteConfig.linkedin} className="hover:text-green hover:underline">LinkedIn</a>
-        </nav>
+        <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-4 text-sm text-muted">
+          <Link href="/privacy" className={footerLink}>Privacy</Link>
+          <a href={siteConfig.linkedin} className={footerLink}>LinkedIn</a>
+        </div>
       </Container>
     </footer>
   );

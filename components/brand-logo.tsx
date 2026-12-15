@@ -13,13 +13,13 @@ const bannerSrc = '/mouselogo_banner.svg';
 
 const variantClasses: Record<NonNullable<BrandLogoProps['variant']>, string> = {
   icon: 'h-10 w-auto',
-  horizontal: 'w-[208px] h-auto sm:w-[214px]',
+  horizontal: 'h-auto w-[158px] sm:w-[214px]',
   full: 'w-[150px] h-auto sm:w-[168px]',
 };
 
 const variantSizes: Record<NonNullable<BrandLogoProps['variant']>, string> = {
   icon: '40px',
-  horizontal: '214px',
+  horizontal: '(max-width: 639px) 158px, 214px',
   full: '168px',
 };
 
@@ -29,7 +29,7 @@ export function BrandLogo({ variant = 'horizontal', tone = 'dark', href = '/', c
     <span className={`inline-flex shrink-0 ${className}`.trim()}>
       <Image
         src={src}
-        alt="Skymouse logo"
+        alt="Skymouse"
         width={variant === 'icon' ? 512 : 800}
         height={variant === 'icon' ? 512 : 200}
         unoptimized

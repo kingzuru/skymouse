@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ChartNoAxesCombined, ClipboardCheck, Route } from 'lucide-react';
 
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
@@ -7,11 +8,12 @@ import { PageHero } from '@/components/page-hero';
 import { Section } from '@/components/section';
 import { SectionHeading } from '@/components/section-heading';
 import { createPageMetadata } from '@/lib/metadata';
+import { assessmentEnquiryPath, enquiryTopics } from '@/lib/site';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Services',
   description:
-    'Governance technology, enterprise systems, digital platforms and managed open-source infrastructure from Skymouse.',
+    'AI and digital transformation advisory, governance technology, enterprise systems and digital platforms from Skymouse.',
   path: '/solutions',
 });
 
@@ -154,11 +156,42 @@ export default function SolutionsPage() {
         secondaryAction={{ href: '/products', label: 'Explore products' }}
       />
 
+      <Section muted id="ai-advisory" className="scroll-mt-28">
+        <SectionHeading
+          title="AI & Digital Transformation Advisory"
+          description="We help Botswana businesses and institutions decide where AI, automation and digital technology can improve how they work. Start with the workflows that cost your team time, delay service or create avoidable rework."
+        />
+        <Card tone="dark" className="mt-7 grid gap-7 p-5 sm:p-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)]">
+          <div>
+            <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">{enquiryTopics.assessment}</h3>
+            <p className="mt-3 max-w-xl text-base leading-7 text-white/90">
+              We review up to three workflows in one department, looking at how people work, what data
+              and systems they rely on, and where process redesign or automation could help.
+            </p>
+            <Button href={assessmentEnquiryPath} variant="accent" surface="dark" className="mt-6">
+              Enquire about the assessment
+            </Button>
+          </div>
+          <ul aria-label="Assessment deliverables" className="grid content-center gap-4 text-sm leading-6">
+            <li className="flex gap-3">
+              <ClipboardCheck size={21} className="mt-0.5 shrink-0 text-gold" aria-hidden="true" />
+              <span>Workflow baseline and readiness findings</span>
+            </li>
+            <li className="flex gap-3">
+              <ChartNoAxesCombined size={21} className="mt-0.5 shrink-0 text-gold" aria-hidden="true" />
+              <span>Ranked opportunities with estimated benefits, risks and oversight needs</span>
+            </li>
+            <li className="flex gap-3">
+              <Route size={21} className="mt-0.5 shrink-0 text-gold" aria-hidden="true" />
+              <span>Executive readout and a 90-day roadmap with owners and decision points</span>
+            </li>
+          </ul>
+        </Card>
+      </Section>
+
       <Section>
         <SectionHeading
-          eyebrow="Commercial model"
-          title="Each solution area is built around a problem, an approach and an operational result."
-          description="We keep the focus on how the institution works, what the system needs to change and what the organisation should be able to do afterward."
+          title="Ways to work with Skymouse"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <Card className="p-6">
@@ -183,9 +216,7 @@ export default function SolutionsPage() {
 
       <Section muted>
         <SectionHeading
-          eyebrow="Capabilities"
-          title="Approved solution areas"
-          description="Technology lists remain secondary to outcomes. Each area below includes the institutional problem, Skymouse approach, delivery result and the next action."
+          title="Technology services"
         />
         <div className="mt-8 grid gap-5">
           {solutionAreas.map((solution) => (
@@ -229,29 +260,9 @@ export default function SolutionsPage() {
         </div>
       </Section>
 
-      <Section>
-        <SectionHeading
-          eyebrow="Cross-links"
-          title="Explore products, projects and contact."
-          description="Skymouse becomes easier to evaluate when the service areas connect to owned products and real project evidence."
-        />
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Button href="/products" variant="secondary">
-            View products
-          </Button>
-          <Button href="/projects" variant="secondary">
-            View projects
-          </Button>
-          <Button href="/contact" variant="primary">
-            Contact Skymouse
-          </Button>
-        </div>
-      </Section>
-
       <CTASection
-        eyebrow="Next step"
-        title="Bring us the institutional problem, not a preselected technology."
-        description="We will help determine what should be configured, integrated, built or left alone."
+        title="Discuss your requirements"
+        description="Tell us which process or system you want to improve."
         primaryAction={{ href: '/contact', label: 'Discuss your requirements' }}
         secondaryAction={{ href: '/projects', label: 'See selected work' }}
       />

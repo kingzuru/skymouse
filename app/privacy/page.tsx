@@ -21,8 +21,8 @@ export default function PrivacyPage() {
           <div>
             <h2 className="text-xl font-semibold text-ink">Email enquiries</h2>
             <p className="mt-2">
-              The corporate site opens your email app when you choose to email Skymouse. We use the
-              information you send to respond to your enquiry and follow up on your request.
+              The contact form prepares a draft in your email app. When you send it, we use the
+              information you provide to respond to your enquiry and follow up on your request.
             </p>
           </div>
           <div>

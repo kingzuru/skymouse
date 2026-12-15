@@ -8,6 +8,7 @@ export const siteConfig = {
     'Skymouse is a Botswana-owned technology company building digital products, enterprise solutions and technology-enabled businesses.',
   footerStatement: 'Built in Botswana. Thinking beyond borders.',
   email: 'info@skymouse.co.bw',
+  phone: '+267 7223 3189',
   location: 'Gaborone, Botswana',
 };
 
@@ -30,3 +31,15 @@ export const contactLinks = {
   partnership: 'mailto:' + siteConfig.email + '?subject=Partnership%20enquiry',
   phone: 'tel:+26772233189',
 };
+
+export const enquiryTopics = {
+  project: 'Business or technology project',
+  assessment: 'AI Readiness & Business Transformation Assessment',
+  konvox: 'Konvox Digital Boards',
+  kwikslip: 'Kwikslip',
+  partnership: 'Business partnership',
+  other: 'Other enquiry',
+} as const;
+
+export const assessmentEnquiryPath = '/contact?topic=assessment#enquiry';
+export const advisoryPath = '/solutions#ai-advisory';
