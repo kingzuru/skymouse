@@ -7,6 +7,7 @@ import {
   ReceiptText,
   ShieldCheck,
 } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 import { Card } from '@/components/card';
@@ -23,10 +24,26 @@ const sectorIcons = {
 
 export function ProjectCard({ project }: { project: ProjectEntry }) {
   const Icon = sectorIcons[project.sector];
+  const screenshot = project.screenshot;
 
   return (
     <Card className="group flex h-full flex-col overflow-hidden focus-within:border-forest hover:border-forest/50">
-      <div className="flex min-h-20 items-center gap-3 bg-forest-deep px-5 py-4 text-white sm:px-6">
+      {screenshot ? (
+        <picture className="block border-b border-border">
+          <source
+            srcSet={`/images/projects/${screenshot.filename}-480.webp 480w, /images/projects/${screenshot.filename}-${screenshot.width}.webp ${screenshot.width}w`}
+            sizes="(min-width: 1280px) 350px, (min-width: 768px) 46vw, calc(100vw - 2rem)"
+          />
+          <Image
+            src={`/images/projects/${screenshot.filename}-${screenshot.width}.webp`}
+            alt={screenshot.alt}
+            width={screenshot.width}
+            height={screenshot.width / 2}
+            className="block aspect-[2/1] h-auto w-full"
+          />
+        </picture>
+      ) : null}
+      <div className="flex min-h-16 items-center gap-3 bg-forest-deep px-5 py-4 text-white sm:px-6">
         <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-gold">
           <Icon size={21} aria-hidden="true" />
         </span>

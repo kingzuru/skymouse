@@ -15,12 +15,22 @@ export type ProjectEntry = {
   outcome: string;
   outcomeLabel?: string;
   stage?: 'In development' | 'Design stage';
+  screenshot?: {
+    filename: string;
+    width: number;
+    alt: string;
+  };
 };
 
 export const projects: ProjectEntry[] = [
   {
     slug: 'ramdda-platform',
     title: 'RAMDDA Platform',
+    screenshot: {
+      filename: 'ramdda',
+      width: 960,
+      alt: 'RAMDDA’s public homepage showing its academic mobility programme and scholarship links.',
+    },
     sector: 'Research and higher education',
     summary:
       'A digital platform for programme information, research opportunities and application support across a pan-African academic mobility programme.',
@@ -39,6 +49,11 @@ export const projects: ProjectEntry[] = [
   {
     slug: 'br-properties-digital-platform',
     title: 'BR Properties Digital Platform',
+    screenshot: {
+      filename: 'br-properties',
+      width: 960,
+      alt: 'BR Properties’ public homepage with commercial real estate, portfolio and enquiry links.',
+    },
     sector: 'Property and real estate',
     summary:
       'A corporate website and content management system for property listings, services and opportunities.',
@@ -59,6 +74,11 @@ export const projects: ProjectEntry[] = [
   {
     slug: 'konvox-governance-platform',
     title: 'Konvox Governance Platform',
+    screenshot: {
+      filename: 'konvox-demo',
+      width: 704,
+      alt: 'Konvox product tour showing the published board pack for a fictional Audit and Risk Committee meeting.',
+    },
     sector: 'Corporate governance',
     summary:
       'A board and committee platform for meeting packs, controlled document access, voting and action tracking.',
