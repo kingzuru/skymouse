@@ -19,7 +19,7 @@ import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Style Guide',
-  description: 'Temporary component reference for the Sprint 1 design system.',
+  description: 'Temporary component reference for the Sprint 1 Design System.',
   path: '/style-guide',
 });
 
@@ -28,7 +28,7 @@ export default function StyleGuidePage() {
     <>
       <PageHero
         eyebrow="Style guide"
-        title="Sprint 1 design system"
+        title="Sprint 1 Design System"
         description="A temporary reference page showing the reusable interface primitives created for the brand system."
         primaryAction={{ href: '/contact', label: 'Primary button' }}
         secondaryAction={{ href: '/solutions', label: 'Secondary button', variant: 'secondary' }}
@@ -37,7 +37,7 @@ export default function StyleGuidePage() {
           <BrandLogo variant="full" />
           <div className="mt-6 text-sm text-muted">
             <p>Logo slots</p>
-            <div className="mt-4 flex items-center gap-4">
+            <div className="mt-4 flex flex-wrap items-center gap-4">
               <BrandLogo variant="horizontal" />
               <BrandLogo variant="icon" />
               <BrandLogo variant="horizontal" tone="light" className="rounded-2xl bg-forest-deep px-4 py-3" />
@@ -49,7 +49,7 @@ export default function StyleGuidePage() {
       <Section>
         <SectionHeading
           eyebrow="Buttons"
-          title="Action hierarchy"
+          title="Action Hierarchy"
           description="Primary, secondary and strategic accent buttons use the approved brand palette and visible focus states."
         />
         <div className="mt-8 flex flex-wrap gap-3">
@@ -68,7 +68,7 @@ export default function StyleGuidePage() {
       <Section muted>
         <SectionHeading
           eyebrow="Cards"
-          title="Reusable card types"
+          title="Reusable Card Types"
           description="The cards reflect the page roles described in the sprint plan."
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
@@ -81,14 +81,14 @@ export default function StyleGuidePage() {
           />
           <ProductCard product={products[0]} />
           <ProjectCard project={projects[0]} />
-          <InsightCard title="Governance needs a system of record" description="Editorial card for long-form insights and thought leadership." meta="Insight" />
+          <InsightCard title="Governance Needs a System of Record" description="Editorial card for long-form insights and thought leadership." meta="Insight" />
         </div>
       </Section>
 
       <Section>
         <SectionHeading
           eyebrow="Capability"
-          title="Trust strip and motif"
+          title="Trust Strip and Motif"
           description="A restrained circuit pathway motif is available for section dividers, headers and call-to-action blocks."
         />
         <div className="mt-8">
@@ -107,7 +107,7 @@ export default function StyleGuidePage() {
 
       <CTASection
         eyebrow="Call to action"
-        title="Temporary system reference"
+        title="Temporary System Reference"
         description="This page exists for Sprint 1 review only and will be removed or replaced when the final page compositions are built."
         primaryAction={{ href: '/contact', label: 'Discuss a project' }}
         secondaryAction={{ href: '/', label: 'Back to home' }}

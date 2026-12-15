@@ -63,7 +63,7 @@ export function ProjectCard({ project }: { project: ProjectEntry }) {
             <Link
               href={`/projects/${project.slug}`}
               aria-label={`Read the ${project.title} case study`}
-              className="inline-flex min-h-10 items-center gap-1.5 rounded-sm text-sm font-semibold text-forest underline underline-offset-4"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-sm text-sm font-semibold text-forest underline underline-offset-4"
             >
               Read case study
               <ArrowUpRight aria-hidden="true" size={16} className="shrink-0" />

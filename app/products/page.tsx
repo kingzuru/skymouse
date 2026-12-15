@@ -18,19 +18,19 @@ export default function ProductsPage() {
     <>
       <PageHero
         eyebrow="Products"
-        title="Software built by Skymouse"
+        title="Software Built by Skymouse"
         description="Konvox supports boards and governance teams. Kwikslip helps small businesses manage customers, billing and payments."
         primaryAction={{ href: contactLinks.konvoxDemo, label: 'Book a Konvox Demo' }}
         secondaryAction={{ href: '/contact', label: 'Ask about a product' }}
       />
       <Section muted>
-        <SectionHeading title="Our product portfolio" />
+        <SectionHeading title="Our Product Portfolio" />
         <div className="mt-8 grid gap-5 md:grid-cols-2">
           {products.map((product) => <ProductCard key={product.slug} product={product} />)}
         </div>
       </Section>
       <CTASection
-        title="Need a system built around your workflow?"
+        title="Need a System Built Around Your Workflow?"
         description="Talk to us about enterprise software, integrations and consulting."
         primaryAction={{ href: '/solutions', label: 'Explore our services' }}
       />

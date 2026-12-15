@@ -19,21 +19,21 @@ export default function PrivacyPage() {
       <Section muted>
         <div className="max-w-2xl space-y-6 text-base leading-7 text-muted">
           <div>
-            <h2 className="text-xl font-semibold text-ink">Email enquiries</h2>
+            <h2 className="text-xl font-semibold text-ink">Email Enquiries</h2>
             <p className="mt-2">
               The contact form prepares a draft in your email app. When you send it, we use the
               information you provide to respond to your enquiry and follow up on your request.
             </p>
           </div>
           <div>
-            <h2 className="text-xl font-semibold text-ink">Product websites</h2>
+            <h2 className="text-xl font-semibold text-ink">Product Websites</h2>
             <p className="mt-2">
               Konvox, Kwikslip and other linked websites operate separately. Review their notices
               before submitting information on those sites.
             </p>
           </div>
           <div>
-            <h2 className="text-xl font-semibold text-ink">Privacy questions</h2>
+            <h2 className="text-xl font-semibold text-ink">Privacy Questions</h2>
             <p className="mt-2">
               Contact <a className="text-green underline" href={contactLinks.email}>{siteConfig.email}</a>.
             </p>

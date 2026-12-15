@@ -17,7 +17,7 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About Us"
-        title="Built in Botswana. Thinking beyond borders."
+        title="Built in Botswana. Thinking Beyond Borders."
         description={siteConfig.description}
         primaryAction={{ href: '/projects', label: 'See our work' }}
         secondaryAction={{ href: '/opportunities', label: 'Work with us' }}
@@ -25,7 +25,7 @@ export default function AboutPage() {
         <BotswanaPhoto photo="advisoryMeeting" priority />
       </PageHero>
       <Section muted>
-        <SectionHeading title="Our history and direction" />
+        <SectionHeading title="Our History and Direction" />
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           <Card className="p-6">
             <h3 className="text-lg font-semibold text-ink">History</h3>
@@ -35,7 +35,7 @@ export default function AboutPage() {
             </p>
           </Card>
           <Card className="p-6">
-            <h3 className="text-lg font-semibold text-ink">How we work</h3>
+            <h3 className="text-lg font-semibold text-ink">How We Work</h3>
             <p className="mt-3 text-sm leading-6 text-muted">
               We start with the way people work, then design around the systems, data and responsibilities
               they already have. We plan for ownership and support from the start.

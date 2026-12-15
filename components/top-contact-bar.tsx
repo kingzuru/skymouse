@@ -17,11 +17,11 @@ export function TopContactBar() {
           </span>
         </div>
 
-        <div className="flex min-w-0 items-center gap-2 text-xs font-medium sm:gap-3">
+        <nav className="flex min-w-0 items-center gap-2 text-xs font-medium sm:gap-3" aria-label="Quick Contact">
           <a
             href={contactLinks.phone}
             aria-label={`Call Skymouse at ${siteConfig.phone}`}
-            className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
+            className="inline-flex min-h-6 items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
             <Icon>
               <svg viewBox="0 0 20 20" aria-hidden="true" className="h-3.5 w-3.5 fill-current">
@@ -35,7 +35,7 @@ export function TopContactBar() {
           <a
             href={contactLinks.email}
             aria-label={`Email Skymouse at ${siteConfig.email}`}
-            className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
+            className="inline-flex min-h-6 items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
             <Icon>
               <svg viewBox="0 0 20 20" aria-hidden="true" className="h-3.5 w-3.5 fill-current">
@@ -51,7 +51,7 @@ export function TopContactBar() {
             target="_blank"
             rel="noreferrer"
             aria-label="Skymouse on LinkedIn"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
+            className="inline-flex min-h-6 items-center gap-1.5 whitespace-nowrap text-white/80 no-underline transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest-deep"
           >
             <Icon>
               <svg viewBox="0 0 20 20" aria-hidden="true" className="h-3.5 w-3.5 fill-current">
@@ -60,7 +60,7 @@ export function TopContactBar() {
             </Icon>
             <span className="hidden sm:inline">LinkedIn</span>
           </a>
-        </div>
+        </nav>
       </Container>
     </div>
   );

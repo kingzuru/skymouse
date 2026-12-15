@@ -55,7 +55,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </Card>
       </PageHero>
       <Section muted>
-        <SectionHeading title={`What ${product.name} is built to do`} />
+        <SectionHeading title={`What ${product.name} Is Built to Do`} />
         <ul className="mt-8 grid gap-5 md:grid-cols-3">
           {product.capabilities.map((capability) => (
             <li key={capability}><Card className="h-full p-6">{capability}</Card></li>

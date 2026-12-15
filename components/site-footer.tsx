@@ -29,7 +29,7 @@ export function SiteFooter() {
             </ul>
           </nav>
           <nav className="grid content-start gap-3" aria-label="Advisory and products">
-            <h2 className="text-sm font-semibold">Advisory and products</h2>
+            <h2 className="text-sm font-semibold">Advisory and Products</h2>
             <ul className="grid gap-2 text-sm text-muted">
               <li><Link href={advisoryPath} className={footerLink}>AI &amp; Digital Transformation Advisory</Link></li>
               <li><Link href={assessmentEnquiryPath} className={footerLink}>Enquire about the assessment</Link></li>

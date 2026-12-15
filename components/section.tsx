@@ -11,7 +11,7 @@ type SectionProps = {
   paddingClassName?: string;
 };
 
-export function Section({ children, className = '', muted = false, tone = 'light', id, paddingClassName = 'py-16 sm:py-20' }: SectionProps) {
+export function Section({ children, className = '', muted = false, tone = 'light', id, paddingClassName = 'py-11 sm:py-16 lg:py-20' }: SectionProps) {
   const surface = tone === 'dark' ? 'bg-forest-deep text-white' : muted ? 'bg-muted' : 'bg-white';
   return (
     <section id={id} className={`${surface} ${paddingClassName} ${className}`.trim()}>

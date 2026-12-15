@@ -16,13 +16,13 @@ export default function OpportunitiesPage() {
     <>
       <PageHero
         eyebrow="Opportunities"
-        title="Build the future with us."
+        title="Build the Future with Us"
         description="Work with a Botswana-owned technology company building products and delivering systems for businesses and institutions."
       />
       <Section muted>
         <div className="grid gap-5 md:grid-cols-2">
           <Card className="p-6 sm:p-8">
-            <h2 className="text-xl font-semibold text-ink">Careers and consulting</h2>
+            <h2 className="text-xl font-semibold text-ink">Careers and Consulting</h2>
             <p className="mt-3 text-sm leading-6 text-muted">
               Open roles and project-based consulting opportunities will appear here with their application instructions.
               Follow Skymouse on LinkedIn for announcements.
@@ -33,7 +33,7 @@ export default function OpportunitiesPage() {
           </Card>
           <div id="partnerships" className="scroll-mt-32">
             <Card className="h-full p-6 sm:p-8">
-              <h2 className="text-xl font-semibold text-ink">Business partnerships</h2>
+              <h2 className="text-xl font-semibold text-ink">Business Partnerships</h2>
               <p className="mt-3 text-sm leading-6 text-muted">
                 If you have a proposal for joint delivery, product distribution or a technology venture,
                 tell us what you want to build and what each partner would contribute.

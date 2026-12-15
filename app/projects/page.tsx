@@ -16,13 +16,13 @@ export default function ProjectsPage() {
     <>
       <PageHero
         eyebrow="Our Work"
-        title="Selected case studies"
+        title="Selected Case Studies"
         description="See how Skymouse builds and supports software for governance, research, property and enterprise operations."
         compact
         primaryAction={{ href: '/contact', label: 'Discuss a project' }}
       />
       <Section muted>
-        <SectionHeading title="Project portfolio" />
+        <SectionHeading title="Project Portfolio" />
         <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {projects.map((project) => <ProjectCard key={project.slug} project={project} />)}
         </div>

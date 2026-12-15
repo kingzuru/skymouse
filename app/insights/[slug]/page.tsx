@@ -89,17 +89,17 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
       <Section muted>
         <SectionHeading
           eyebrow="Related insights"
-          title="Continue the conversation."
+          title="Continue the Conversation"
           description="Related articles keep the editorial section connected without becoming a content farm."
         />
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {related.map((item) => (
             <Card key={item.slug} className="p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-green">{item.category}</p>
-              <h2 className="mt-3 text-lg font-semibold text-ink">{item.title}</h2>
+              <h3 className="mt-3 text-lg font-semibold text-ink">{item.title}</h3>
               <p className="mt-3 text-sm leading-7 text-muted">{item.summary}</p>
               <div className="mt-5">
-                <Link href={`/insights/${item.slug}`} className="text-sm font-semibold text-green">
+                <Link href={`/insights/${item.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-forest underline" aria-label={`Read article: ${item.title}`}>
                   Read article
                 </Link>
               </div>
@@ -118,7 +118,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
 
       <CTASection
         eyebrow="Practical thinking"
-        title="Ideas are useful when they improve decisions."
+        title="Ideas That Improve Decisions"
         description="Follow Skymouse for practical thinking on governance, institutional technology and digital independence."
         primaryAction={{ href: '/contact', label: 'Get in touch' }}
         secondaryAction={{ href: '/projects', label: 'See project evidence' }}

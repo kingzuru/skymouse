@@ -85,7 +85,7 @@ export default function SolutionsPage() {
     <>
       <PageHero
         eyebrow="Services"
-        title="Technology designed around the way institutions actually work."
+        title="Technology Designed Around the Way Institutions Work"
         description="Skymouse helps organisations replace fragmented processes, manual controls and disconnected tools with digital systems that improve visibility, accountability and execution."
         primaryAction={{ href: '/contact', label: 'Discuss your requirements' }}
         secondaryAction={{ href: '/products', label: 'Explore products' }}
@@ -125,7 +125,7 @@ export default function SolutionsPage() {
       </Section>
 
       <Section muted>
-        <SectionHeading title="Technology services" />
+        <SectionHeading title="Technology Services" />
         <div className="mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {solutionAreas.map((solution) => (
             <SolutionCard key={solution.title} {...solution} />
@@ -135,7 +135,7 @@ export default function SolutionsPage() {
 
       <Section>
         <SectionHeading
-          title="Ways to work with Skymouse"
+          title="Ways to Work with Skymouse"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <Card className="p-6">
@@ -159,7 +159,7 @@ export default function SolutionsPage() {
       </Section>
 
       <CTASection
-        title="Discuss your requirements"
+        title="Discuss Your Requirements"
         description="Tell us which process or system you want to improve."
         primaryAction={{ href: '/contact', label: 'Discuss your requirements' }}
         secondaryAction={{ href: '/projects', label: 'See selected work' }}

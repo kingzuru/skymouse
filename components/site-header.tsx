@@ -16,6 +16,7 @@ export function SiteHeader() {
   const pathname = usePathname().replace(/\/$/, '') || '/';
   const [mobileOpen, setMobileOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const header = useRef<HTMLElement>(null);
 
   useEffect(() => {
     setMobileOpen(false);
@@ -33,11 +34,17 @@ export function SiteHeader() {
       }
     }
 
+    function onPointerDown(event: PointerEvent) {
+      if (event.target instanceof Node && !header.current?.contains(event.target)) close();
+    }
+
     desktop.addEventListener('change', close);
     window.addEventListener('keydown', onKeyDown);
+    document.addEventListener('pointerdown', onPointerDown);
     return () => {
       desktop.removeEventListener('change', close);
       window.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('pointerdown', onPointerDown);
     };
   }, [mobileOpen]);
 
@@ -65,7 +72,7 @@ export function SiteHeader() {
   }
 
   return (
-    <header className="sticky top-8 z-40 border-b border-border bg-white">
+    <header ref={header} className="sticky top-8 z-40 border-b border-border bg-white">
       <Container className="flex h-[4.5rem] items-center justify-between gap-3">
         <BrandLogo variant="horizontal" />
         <nav className="hidden items-center gap-6 xl:flex 2xl:gap-8" aria-label="Primary">
@@ -79,11 +86,12 @@ export function SiteHeader() {
           type="button"
           onClick={() => setMobileOpen((open) => !open)}
           className={`inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-md border border-border px-3 text-sm font-semibold text-ink hover:border-forest hover:text-forest xl:hidden ${navFocus}`}
+          aria-label={mobileOpen ? 'Close' : 'Menu'}
           aria-expanded={mobileOpen}
           aria-controls="mobile-navigation"
         >
           {mobileOpen ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
-          {mobileOpen ? 'Close menu' : 'Menu'}
+          {mobileOpen ? 'Close' : 'Menu'}
         </button>
       </Container>
 

@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation';
 
 import { contactLinks, enquiryTopics } from '@/lib/site';
 
-const fieldClass = 'mt-1.5 w-full rounded-lg border border-[#87978e] bg-white px-3 py-2.5 text-base text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/30';
+const fieldClass = 'mt-1.5 min-w-0 w-full rounded-lg border border-[#87978e] bg-white px-3 py-2.5 text-base font-normal text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/30';
 
 export function ContactEnquiryForm() {
   const params = useSearchParams();
@@ -55,7 +55,7 @@ function EnquiryFields({ defaultTopic }: { defaultTopic: string }) {
         <label className="text-sm font-semibold text-ink">
           Enquiry topic
           <select className={fieldClass} name="topic" defaultValue={defaultTopic}>
-            {Object.entries(enquiryTopics).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+            {Object.entries(enquiryTopics).map(([key, label]) => <option key={key} value={key}>{key === 'assessment' ? 'AI Readiness Assessment' : label}</option>)}
           </select>
         </label>
         <label className="text-sm font-semibold text-ink">

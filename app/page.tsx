@@ -85,7 +85,7 @@ export default function HomePage() {
       </Section>
 
       <CTASection
-        title="Build the future with us."
+        title="Build the Future with Us"
         description="Explore career, consulting and business partnership opportunities at Skymouse."
         primaryAction={{ href: '/opportunities', label: 'View opportunities' }}
       />

@@ -63,7 +63,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       <Section>
         <SectionHeading
           eyebrow="Project summary"
-          title="Problem, intervention and outcome."
+          title="Problem, Intervention and Outcome"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-3">
           <Card className="p-6">
@@ -84,7 +84,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       <Section muted>
         <SectionHeading
           eyebrow="Skymouse contribution"
-          title="The work performed on this engagement."
+          title="Skymouse’s Role"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.72fr)]">
           <Card className="p-6">
@@ -111,7 +111,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
       <CTASection
         eyebrow="Next step"
-        title="Bring us the institutional problem, not a preselected technology."
+        title="Discuss a Similar Project"
         description="Skymouse can help determine what should be configured, integrated, built or left alone."
         primaryAction={{ href: '/contact', label: 'Start a conversation' }}
         secondaryAction={{ href: '/solutions', label: 'Review solutions' }}
