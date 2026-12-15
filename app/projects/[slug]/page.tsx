@@ -63,8 +63,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       <Section>
         <SectionHeading
           eyebrow="Project summary"
-          title="Problem, intervention and outcome."
-          description="The page structure stays restrained and evidence-led so the public record remains accurate."
+          title="Problem, Intervention and Outcome"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-3">
           <Card className="p-6">
@@ -76,7 +75,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             <p className="mt-3 text-sm leading-7 text-muted">{project.deliveryType}</p>
           </Card>
           <Card className="p-6">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">Outcome</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">{project.outcomeLabel ?? 'Outcome'}</p>
             <p className="mt-3 text-sm leading-7 text-muted">{project.outcome}</p>
           </Card>
         </div>
@@ -85,8 +84,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       <Section muted>
         <SectionHeading
           eyebrow="Skymouse contribution"
-          title="The work performed on this engagement."
-          description="The content remains intentionally restrained and avoids unsupported metrics or client claims."
+          title="Skymouse’s Role"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.72fr)]">
           <Card className="p-6">
@@ -99,11 +97,6 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           <Card className="p-6">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">Sector</p>
             <p className="mt-3 text-sm leading-7 text-muted">{project.sector}</p>
-            {project.publishNote ? (
-              <p className="mt-5 rounded-2xl border border-border bg-orange-soft p-4 text-sm leading-6 text-muted">
-                {project.publishNote}
-              </p>
-            ) : null}
           </Card>
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
@@ -118,7 +111,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
       <CTASection
         eyebrow="Next step"
-        title="Bring us the institutional problem, not a preselected technology."
+        title="Discuss a Similar Project"
         description="Skymouse can help determine what should be configured, integrated, built or left alone."
         primaryAction={{ href: '/contact', label: 'Start a conversation' }}
         secondaryAction={{ href: '/solutions', label: 'Review solutions' }}

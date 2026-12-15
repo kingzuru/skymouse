@@ -22,7 +22,7 @@ export default function InsightsPage() {
     <>
       <PageHero
         eyebrow="Insights"
-        title="Thinking beyond software delivery."
+        title="Thinking Beyond Software Delivery"
         description="Technology decisions shape how institutions govern, preserve knowledge, manage risk and serve people. Skymouse Insights examines the practical questions behind digital transformation, governance technology, open source and institutional capability."
         primaryAction={{ href: '/contact', label: 'Talk to Skymouse' }}
         secondaryAction={{ href: '/solutions', label: 'Explore solutions' }}
@@ -31,7 +31,7 @@ export default function InsightsPage() {
       <Section>
         <SectionHeading
           eyebrow="Editorial themes"
-          title="Questions that matter to institutions."
+          title="Questions That Matter to Institutions"
           description="The articles are designed to be understandable to executives, governance professionals and technical readers."
         />
         <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -40,13 +40,13 @@ export default function InsightsPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-green">
                 {insight.category}
               </p>
-              <h2 className="mt-3 text-xl font-semibold text-ink">{insight.title}</h2>
+              <h3 className="mt-3 text-xl font-semibold text-ink">{insight.title}</h3>
               <p className="mt-3 text-sm leading-7 text-muted">{insight.summary}</p>
               <p className="mt-4 text-xs font-medium uppercase tracking-[0.18em] text-ink">
                 {readingTime(insight.summary.split(/\s+/).length + insight.lead.split(/\s+/).length)} min read
               </p>
               <div className="mt-5">
-                <Link href={`/insights/${insight.slug}`} className="text-sm font-semibold text-green">
+                <Link href={`/insights/${insight.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-forest underline" aria-label={`Read article: ${insight.title}`}>
                   Read article
                 </Link>
               </div>
@@ -58,7 +58,7 @@ export default function InsightsPage() {
       <Section muted>
         <SectionHeading
           eyebrow="Publishing standard"
-          title="Every article should improve decisions."
+          title="Our Editorial Approach"
           description="Begin with a clear institutional problem, use practical examples rather than empty technology language, and end with an intelligent conclusion or practical principle."
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
@@ -93,7 +93,7 @@ export default function InsightsPage() {
 
       <CTASection
         eyebrow="Ideas"
-        title="Ideas are useful when they improve decisions."
+        title="Ideas That Improve Decisions"
         description="Follow Skymouse for practical thinking on governance, institutional technology and digital independence."
         primaryAction={{ href: '/contact', label: 'Get in touch' }}
         secondaryAction={{ href: '/about', label: 'Learn about Skymouse' }}

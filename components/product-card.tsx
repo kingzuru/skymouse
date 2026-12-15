@@ -1,52 +1,24 @@
 import Link from 'next/link';
 
+import { ArrowRight, ExternalLink } from 'lucide-react';
+
+import { ProductLogo } from '@/components/product-logo';
 import { Card } from '@/components/card';
-import { CardMedia } from '@/components/card-media';
+import type { products } from '@/lib/products';
 
-type ProductCardProps = {
-  title: string;
-  description: string;
-  href?: string;
-  label?: string;
-  imageSrc?: string;
-  imageAlt?: string;
-  imagePosition?: string;
-  imagePriority?: boolean;
-};
-
-export function ProductCard({
-  title,
-  description,
-  href,
-  label,
-  imageSrc,
-  imageAlt,
-  imagePosition,
-  imagePriority,
-}: ProductCardProps) {
-  const content = (
-    <Card className="overflow-hidden bg-forest-deep p-6 text-white transition hover:-translate-y-0.5">
-      <CardMedia
-        imageSrc={imageSrc}
-        imageAlt={imageAlt}
-        imagePosition={imagePosition}
-        imagePriority={imagePriority}
-        tone="dark"
-        className="aspect-[16/10]"
-      />
-      <p className="mt-5 text-xs font-semibold uppercase tracking-[0.22em] text-gold">{label ?? 'Product'}</p>
-      <h3 className="mt-3 text-xl font-semibold">{title}</h3>
-      <p className="mt-3 text-sm leading-6 text-white/80">{description}</p>
+export function ProductCard({ product }: { product: (typeof products)[number] }) {
+  return (
+    <Card tone="dark" className="flex h-full flex-col p-6 sm:p-8">
+      <div className="mb-5 inline-flex min-h-16 w-fit max-w-full items-center rounded-lg bg-white px-4 py-2">
+        <ProductLogo product={product} />
+      </div>
+      <p className="text-sm font-semibold text-gold">{product.category}</p>
+      <h3 className="mt-3 text-3xl font-semibold">{product.name}</h3>
+      <p className="mt-3 text-base leading-7 text-white/80">{product.summary}</p>
+      <div className="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 text-sm font-semibold underline-offset-4">
+        <Link href={`/products/${product.slug}`} className="inline-flex items-center gap-2 underline">Explore {product.name}<ArrowRight size={16} aria-hidden="true" /></Link>
+        <a href={product.website} className="inline-flex items-center gap-2 text-gold underline">{product.domain}<ExternalLink size={14} aria-hidden="true" /></a>
+      </div>
     </Card>
   );
-
-  if (href) {
-    return (
-      <Link href={href} className="block no-underline">
-        {content}
-      </Link>
-    );
-  }
-
-  return content;
 }

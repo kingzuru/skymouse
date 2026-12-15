@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 import { insights } from '@/lib/insights';
+import { products } from '@/lib/products';
 import { siteConfig, navigation } from '@/lib/site';
 import { projects } from '@/lib/portfolio';
 
@@ -14,6 +15,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
   }));
 
+  const productRoutes = products.map((product) => ({
+    url: `${siteConfig.url}/products/${product.slug}/`,
+    lastModified: now,
+  }));
+
   const projectRoutes = projects.map((project) => ({
     url: `${siteConfig.url}/projects/${project.slug}`,
     lastModified: now,
@@ -24,5 +30,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
   }));
 
-  return [...staticRoutes, ...projectRoutes, ...insightRoutes];
+  return [...staticRoutes, { url: `${siteConfig.url}/privacy/` }, ...productRoutes, ...projectRoutes, ...insightRoutes];
 }

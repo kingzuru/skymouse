@@ -71,9 +71,12 @@ export default function RootLayout({ children }: RootLayoutProps) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }}
         />
         <div className="flex min-h-screen flex-col">
+          <a href="#main-content" className="sr-only z-[60] rounded-md bg-white px-4 py-2 text-forest focus:not-sr-only focus:fixed focus:left-3 focus:top-3">
+            Skip to content
+          </a>
           <TopContactBar />
           <SiteHeader />
-          <main className="flex-1">{children}</main>
+          <main id="main-content" tabIndex={-1} className="flex-1 scroll-mt-28">{children}</main>
           <SiteFooter />
         </div>
       </body>

@@ -1,0 +1,45 @@
+import { PageHero } from '@/components/page-hero';
+import { Section } from '@/components/section';
+import { createPageMetadata } from '@/lib/metadata';
+import { contactLinks, siteConfig } from '@/lib/site';
+
+export const metadata = createPageMetadata({
+  title: 'Website Privacy',
+  description: 'How to contact Skymouse about privacy and website enquiries.',
+  path: '/privacy',
+});
+
+export default function PrivacyPage() {
+  return (
+    <>
+      <PageHero
+        title="Website Privacy"
+        description="This notice covers enquiries made through the Skymouse corporate website."
+      />
+      <Section muted>
+        <div className="max-w-2xl space-y-6 text-base leading-7 text-muted">
+          <div>
+            <h2 className="text-xl font-semibold text-ink">Email Enquiries</h2>
+            <p className="mt-2">
+              The contact form prepares a draft in your email app. When you send it, we use the
+              information you provide to respond to your enquiry and follow up on your request.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-xl font-semibold text-ink">Product Websites</h2>
+            <p className="mt-2">
+              Konvox, Kwikslip and other linked websites operate separately. Review their notices
+              before submitting information on those sites.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-xl font-semibold text-ink">Privacy Questions</h2>
+            <p className="mt-2">
+              Contact <a className="text-green underline" href={contactLinks.email}>{siteConfig.email}</a>.
+            </p>
+          </div>
+        </div>
+      </Section>
+    </>
+  );
+}
