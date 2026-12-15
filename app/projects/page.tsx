@@ -17,7 +17,8 @@ export default function ProjectsPage() {
       <PageHero
         eyebrow="Our Work"
         title="Selected case studies"
-        description="See what Skymouse built, what each engagement involved and where the work stands."
+        description="See how Skymouse builds and supports software for governance, research, property and enterprise operations."
+        compact
         primaryAction={{ href: '/contact', label: 'Discuss a project' }}
       />
       <Section muted>

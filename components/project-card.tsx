@@ -1,21 +1,59 @@
+import {
+  ArrowUpRight,
+  Building2,
+  ChartNoAxesCombined,
+  GraduationCap,
+  Landmark,
+  ReceiptText,
+  ShieldCheck,
+} from 'lucide-react';
 import Link from 'next/link';
 
 import { Card } from '@/components/card';
 import type { ProjectEntry } from '@/lib/portfolio';
 
+const sectorIcons = {
+  'Research and higher education': GraduationCap,
+  'Property and real estate': Building2,
+  'Corporate governance': ShieldCheck,
+  'Small business operations': ReceiptText,
+  'Local government': Landmark,
+  'Public enterprise governance and performance': ChartNoAxesCombined,
+};
+
 export function ProjectCard({ project }: { project: ProjectEntry }) {
+  const Icon = sectorIcons[project.sector];
+
   return (
-    <Card className="flex h-full flex-col p-6">
-      <p className="text-sm font-semibold text-green">{project.sector}</p>
-      <h3 className="mt-3 text-lg font-semibold text-ink">{project.title}</h3>
-      <p className="mt-2 text-sm leading-6 text-muted">{project.summary}</p>
-      <Link
-        href={`/projects/${project.slug}`}
-        aria-label={`Read the ${project.title} case study`}
-        className="mt-auto self-start pt-5 text-sm font-semibold text-green underline underline-offset-4"
-      >
-        Read case study
-      </Link>
+    <Card className="group flex h-full flex-col overflow-hidden focus-within:border-forest hover:border-forest/50">
+      <div className="flex min-h-20 items-center gap-3 bg-forest-deep px-5 py-4 text-white sm:px-6">
+        <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-gold">
+          <Icon size={21} aria-hidden="true" />
+        </span>
+        <p className="text-sm font-medium leading-snug">{project.sector}</p>
+      </div>
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
+        {project.stage ? (
+          <p className="mb-2 w-fit rounded-md bg-surface-green px-2.5 py-1 text-xs font-semibold text-forest">
+            {project.stage}
+          </p>
+        ) : null}
+        <h3 className="text-xl font-semibold leading-tight text-ink">{project.title}</h3>
+        <p className="mt-3 text-sm leading-6 text-muted">{project.summary}</p>
+        <div className="mt-auto pt-5">
+          <div className="flex min-h-11 flex-wrap items-center justify-between gap-x-2 gap-y-2 border-t border-border pt-3">
+            <p className="text-xs font-medium text-muted">{project.deliveryType}</p>
+            <Link
+              href={`/projects/${project.slug}`}
+              aria-label={`Read the ${project.title} case study`}
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-sm text-sm font-semibold text-forest underline underline-offset-4"
+            >
+              Read case study
+              <ArrowUpRight aria-hidden="true" size={16} className="shrink-0" />
+            </Link>
+          </div>
+        </div>
+      </div>
     </Card>
   );
 }

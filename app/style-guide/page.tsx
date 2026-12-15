@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ShieldCheck } from 'lucide-react';
 
 import { Button } from '@/components/button';
 import { CTASection } from '@/components/cta-section';
@@ -71,7 +72,13 @@ export default function StyleGuidePage() {
           description="The cards reflect the page roles described in the sprint plan."
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
-          <SolutionCard title="Governance technology" description="A structured capability card for institutional solutions." index="01" />
+          <SolutionCard
+            title="Governance Technology"
+            description="Meeting materials, decisions and follow-up in one workspace."
+            icon={ShieldCheck}
+            capabilities={['Board packs', 'Decision registers', 'Action tracking']}
+            action="Discuss governance technology"
+          />
           <ProductCard product={products[0]} />
           <ProjectCard project={projects[0]} />
           <InsightCard title="Governance needs a system of record" description="Editorial card for long-form insights and thought leadership." meta="Insight" />

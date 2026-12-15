@@ -1,13 +1,20 @@
 export type ProjectEntry = {
   slug: string;
   title: string;
-  sector: string;
+  sector:
+    | 'Research and higher education'
+    | 'Property and real estate'
+    | 'Corporate governance'
+    | 'Small business operations'
+    | 'Local government'
+    | 'Public enterprise governance and performance';
   summary: string;
   contribution: string[];
   intervention: string;
   deliveryType: string;
   outcome: string;
   outcomeLabel?: string;
+  stage?: 'In development' | 'Design stage';
 };
 
 export const projects: ProjectEntry[] = [
@@ -16,7 +23,7 @@ export const projects: ProjectEntry[] = [
     title: 'RAMDDA Platform',
     sector: 'Research and higher education',
     summary:
-      'A digital platform supporting Research and Academic Mobility for Drug Discovery in Africa.',
+      'A digital platform for programme information, research opportunities and application support across a pan-African academic mobility programme.',
     contribution: [
       'Digital platform design and development',
       'Opportunity and programme content presentation',
@@ -34,7 +41,7 @@ export const projects: ProjectEntry[] = [
     title: 'BR Properties Digital Platform',
     sector: 'Property and real estate',
     summary:
-      'A modern corporate and property portfolio website designed to communicate identity, services, leadership, portfolio and opportunities with greater clarity.',
+      'A corporate website and content management system for property listings, services and opportunities.',
     contribution: [
       'Corporate website architecture and development',
       'Headless content-management implementation',
@@ -54,7 +61,7 @@ export const projects: ProjectEntry[] = [
     title: 'Konvox Governance Platform',
     sector: 'Corporate governance',
     summary:
-      'A board and committee management platform designed to improve meeting preparation, controlled information access, decision records, voting and accountability.',
+      'A board and committee platform for meeting packs, controlled document access, voting and action tracking.',
     contribution: [
       'Product strategy and system architecture',
       'Board, committee, meeting and agenda workflows',
@@ -72,9 +79,10 @@ export const projects: ProjectEntry[] = [
   {
     slug: 'kwikslip-business-management',
     title: 'Kwikslip Business Management',
+    stage: 'In development',
     sector: 'Small business operations',
     summary:
-      'An owned product in development to make quoting, invoicing and payment follow-up easier for small businesses.',
+      'A Skymouse product for helping Botswana small businesses quote, invoice and follow up on payments in one place.',
     contribution: [
       'Product design for Botswana small businesses',
       'Customer, quotation and invoicing workflows',
@@ -92,7 +100,7 @@ export const projects: ProjectEntry[] = [
     title: 'Municipal Revenue and Billing Support',
     sector: 'Local government',
     summary:
-      'Specialised software and database support for municipal billing, reporting and revenue-management processes integrated with an existing accounting environment.',
+      'Billing recovery, reporting and database support built around an existing municipal accounting system.',
     contribution: [
       'SQL Server procedure analysis and remediation',
       'Billing-batch recovery and generation',
@@ -110,9 +118,10 @@ export const projects: ProjectEntry[] = [
   {
     slug: 'institutional-performance-platform',
     title: 'Institutional Performance Platform',
+    stage: 'Design stage',
     sector: 'Public enterprise governance and performance',
     summary:
-      'An enterprise platform initiative focused on governance, performance monitoring, reporting and institutional oversight.',
+      'System design for an enterprise platform that brings governance workflows, performance monitoring and reporting together.',
     contribution: [
       'Project mobilisation and inception planning',
       'Governance and delivery framework design',
