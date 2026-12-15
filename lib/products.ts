@@ -2,6 +2,7 @@ export const products = [
   {
     slug: 'konvox',
     name: 'Konvox',
+    logo: { src: '/images/products/konvox-logo.svg', width: 1758, height: 525 },
     category: 'Digital Boards',
     summary: 'Enterprise board management and digital governance.',
     description:
@@ -17,6 +18,7 @@ export const products = [
   {
     slug: 'kwikslip',
     name: 'Kwikslip',
+    logo: { src: '/images/products/kwikslip-logo.webp', width: 160, height: 160 },
     category: 'Business Management',
     summary: 'Helping small businesses operate, grow and get paid.',
     description:

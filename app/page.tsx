@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { ChartNoAxesCombined, Compass, Layers3, Workflow } from 'lucide-react';
+
+import { BotswanaPhoto } from '@/components/botswana-photo';
 
 import { Card } from '@/components/card';
 import { CTASection } from '@/components/cta-section';
@@ -20,32 +23,24 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 const capabilities = [
-  { title: 'Enterprise Software', description: 'Governance, operational workflows and systems built around the way organisations work.' },
-  { title: 'Digital Transformation', description: 'Redesign processes and connect existing systems, data and services.' },
-  { title: 'Business Intelligence', description: 'Turn operational data into reports and dashboards people can act on.' },
-  { title: 'Technology Consulting', description: 'Plan technology investments, system architecture and delivery.' },
+  { title: 'Enterprise Software', icon: Layers3, description: 'Governance, operational workflows and systems built around the way organisations work.' },
+  { title: 'Digital Transformation', icon: Workflow, description: 'Redesign processes and connect existing systems, data and services.' },
+  { title: 'Business Intelligence', icon: ChartNoAxesCombined, description: 'Turn operational data into reports and dashboards people can act on.' },
+  { title: 'Technology Consulting', icon: Compass, description: 'Plan technology investments, system architecture and delivery.' },
 ];
 
 export default function HomePage() {
   return (
     <>
       <PageHero
+        tone="dark"
         eyebrow={siteConfig.footerStatement}
         title="Building Technology. Creating Business Value."
         description={siteConfig.description}
         primaryAction={{ href: '/products', label: 'Explore Our Products', variant: 'accent' }}
         secondaryAction={{ href: '/opportunities', label: 'Work With Us' }}
       >
-        <Card tone="dark" className="p-6 sm:p-8">
-          <h2 className="text-2xl font-semibold">Technology for businesses and institutions</h2>
-          <p className="mt-4 text-base leading-7 text-white/80">
-            We develop digital products and enterprise solutions that help organisations operate, grow
-            and transform.
-          </p>
-          <Link href="/contact" className="mt-5 inline-block font-semibold text-gold underline underline-offset-4">
-            Discuss a project
-          </Link>
-        </Card>
+        <BotswanaPhoto photo="cbd" priority dark />
       </PageHero>
 
       <Section>
@@ -62,6 +57,9 @@ export default function HomePage() {
         <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {capabilities.map((capability) => (
             <Card key={capability.title} className="p-6">
+              <span className="mb-4 inline-flex rounded-lg bg-surface-green p-2.5 text-forest">
+                <capability.icon size={22} aria-hidden="true" />
+              </span>
               <h3 className="text-lg font-semibold text-ink">{capability.title}</h3>
               <p className="mt-3 text-sm leading-6 text-muted">{capability.description}</p>
             </Card>

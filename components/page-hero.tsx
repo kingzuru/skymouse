@@ -40,11 +40,11 @@ export function PageHero({
   return (
     <Section
       paddingClassName={compact ? 'py-12 sm:py-16' : undefined}
-      className={dark ? 'relative overflow-hidden !bg-forest-deep text-white' : 'relative overflow-hidden bg-white'}
-      muted={false}
+      className="relative overflow-hidden"
+      tone={tone}
     >
       <InstitutionalGrid className={dark ? 'opacity-100' : 'opacity-80'} />
-      <div className="relative z-10 grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(320px,0.9fr)] lg:items-start">
+      <div className="relative z-10 grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(320px,0.9fr)] lg:items-center">
         <div className="max-w-3xl">
           {eyebrow ? (
             <p className={`text-xs font-semibold uppercase tracking-[0.24em] ${dark ? 'text-gold' : 'text-green'}`}>
@@ -60,12 +60,12 @@ export function PageHero({
           {(primaryAction || secondaryAction) ? (
             <div className="mt-8 flex flex-wrap gap-3">
               {primaryAction ? (
-                <Button href={primaryAction.href} variant={primaryAction.variant ?? 'primary'}>
+                <Button href={primaryAction.href} variant={primaryAction.variant ?? 'primary'} surface={tone}>
                   {primaryAction.label}
                 </Button>
               ) : null}
               {secondaryAction ? (
-                <Button href={secondaryAction.href} variant={secondaryAction.variant ?? 'secondary'}>
+                <Button href={secondaryAction.href} variant={secondaryAction.variant ?? 'secondary'} surface={tone}>
                   {secondaryAction.label}
                 </Button>
               ) : null}

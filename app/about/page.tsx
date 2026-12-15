@@ -1,3 +1,4 @@
+import { BotswanaPhoto } from '@/components/botswana-photo';
 import { Card } from '@/components/card';
 import { PageHero } from '@/components/page-hero';
 import { Section } from '@/components/section';
@@ -20,7 +21,9 @@ export default function AboutPage() {
         description={siteConfig.description}
         primaryAction={{ href: '/projects', label: 'See our work' }}
         secondaryAction={{ href: '/opportunities', label: 'Work with us' }}
-      />
+      >
+        <BotswanaPhoto photo="mainMall" priority />
+      </PageHero>
       <Section muted>
         <SectionHeading title="Our history and direction" />
         <div className="mt-8 grid gap-5 md:grid-cols-3">

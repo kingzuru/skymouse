@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
+import { ProductLogo } from '@/components/product-logo';
 import { PageHero } from '@/components/page-hero';
 import { Section } from '@/components/section';
 import { SectionHeading } from '@/components/section-heading';
@@ -48,7 +49,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
         secondaryAction={isKonvox
           ? { href: product.website, label: `Visit ${product.domain}` }
           : { href: contactLinks.kwikslipEnquiry, label: 'Enquire about Kwikslip' }}
-      />
+      >
+        <Card className="flex min-h-28 max-w-sm items-center px-6 py-5">
+          <ProductLogo product={product} />
+        </Card>
+      </PageHero>
       <Section muted>
         <SectionHeading title={`What ${product.name} is built to do`} />
         <ul className="mt-8 grid gap-5 md:grid-cols-3">

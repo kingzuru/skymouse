@@ -11,6 +11,7 @@ module.exports = {
         gold: 'var(--brand-gold)',
         ink: 'var(--brand-ink)',
         surface: 'var(--surface)',
+        'surface-green': 'var(--surface-green)',
         muted: 'var(--surface-muted)',
         border: 'var(--border)',
       },

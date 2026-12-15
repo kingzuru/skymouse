@@ -52,7 +52,6 @@ details > summary::-webkit-details-marker {
   h4,
   h5,
   h6 {
-    color: var(--brand-ink);
     letter-spacing: -0.02em;
   }
 
