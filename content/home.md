@@ -53,6 +53,8 @@ High-quality institutional websites, portals, knowledge platforms and content sy
 
 Deployment, hosting, integration, maintenance and support for open-source business platforms that give organisations greater control over their technology.
 
+MouseCloud provides managed cloud hosting and infrastructure. MouseWatch provides infrastructure monitoring. See the managed infrastructure section on the Services page for further details.
+
 ## Products
 
 ### Heading

@@ -90,6 +90,16 @@ Open-source platforms can give organisations powerful capability and greater ind
 - Reverse proxy, SSL and domain configuration
 - Integration with existing business systems
 
+### MouseCloud — Cloud & Infrastructure
+
+Managed cloud hosting and infrastructure for websites, applications and selected open-source platforms. It covers VPS, container and private-cloud hosting, application deployment, infrastructure maintenance, and backups and recovery planning.
+
+### MouseWatch — Infrastructure Monitoring
+
+Infrastructure monitoring to help identify availability issues and expiring SSL certificates, with website and service availability checks, SSL certificate expiry monitoring, and email and Telegram alert notifications.
+
+MouseCloud and MouseWatch are managed service offerings. Enquire with Skymouse to discuss the scope and requirements of either service.
+
 ## Data, reporting and integration
 
 Institutions often have valuable data trapped across spreadsheets, legacy databases and departmental applications. We help make that data usable without pretending every existing system must be discarded.

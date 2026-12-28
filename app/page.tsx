@@ -6,6 +6,7 @@ import { BotswanaPhoto } from '@/components/botswana-photo';
 
 import { Card } from '@/components/card';
 import { CTASection } from '@/components/cta-section';
+import { InfrastructureBrands } from '@/components/infrastructure-brands';
 import { PageHero } from '@/components/page-hero';
 import { ProductCard } from '@/components/product-card';
 import { ProjectCard } from '@/components/project-card';
@@ -69,6 +70,14 @@ export default function HomePage() {
         <Link href="/solutions" className="mt-6 inline-block font-semibold text-green underline underline-offset-4">
           Explore our services
         </Link>
+      </Section>
+
+      <Section id="managed-infrastructure" className="scroll-mt-28">
+        <SectionHeading
+          title="Managed Infrastructure"
+          description="Hosting and monitoring that help you keep your digital systems running beyond launch."
+        />
+        <InfrastructureBrands />
       </Section>
 
       <Section id="about" className="scroll-mt-28">

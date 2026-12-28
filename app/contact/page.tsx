@@ -10,7 +10,7 @@ import { contactLinks, siteConfig } from '@/lib/site';
 
 export const metadata = createPageMetadata({
   title: 'Contact',
-  description: 'Contact Skymouse about AI readiness, a technology project, Konvox or Kwikslip.',
+  description: 'Contact Skymouse about AI readiness, technology projects, Konvox, Kwikslip or managed infrastructure.',
   path: '/contact',
 });
 

@@ -37,9 +37,14 @@ export const enquiryTopics = {
   assessment: 'AI Readiness & Business Transformation Assessment',
   konvox: 'Konvox Digital Boards',
   kwikslip: 'Kwikslip',
+  mousecloud: 'MouseCloud — Cloud & Infrastructure',
+  mousewatch: 'MouseWatch — Infrastructure Monitoring',
   partnership: 'Business partnership',
   other: 'Other enquiry',
 } as const;
 
 export const assessmentEnquiryPath = '/contact?topic=assessment#enquiry';
 export const advisoryPath = '/solutions#ai-advisory';
+export const infrastructurePath = '/solutions#managed-infrastructure';
+export const infrastructureEnquiryPath = (topic: 'mousecloud' | 'mousewatch') =>
+  `/contact?topic=${topic}#enquiry`;

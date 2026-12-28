@@ -40,6 +40,8 @@ Botswana
 - Public-sector digital systems
 - Websites and institutional platforms
 - Managed open-source infrastructure
+- MouseCloud — Cloud & Infrastructure
+- MouseWatch — Infrastructure Monitoring
 - Data, reporting and integration
 - Technology strategy and solution design
 - Partnerships and product demonstrations

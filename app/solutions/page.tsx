@@ -6,7 +6,6 @@ import {
   Compass,
   Landmark,
   Route,
-  Server,
   ShieldCheck,
   Workflow,
 } from 'lucide-react';
@@ -14,6 +13,7 @@ import {
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
 import { CTASection } from '@/components/cta-section';
+import { InfrastructureBrands } from '@/components/infrastructure-brands';
 import { PageHero } from '@/components/page-hero';
 import { Section } from '@/components/section';
 import { SectionHeading } from '@/components/section-heading';
@@ -24,7 +24,7 @@ import { assessmentEnquiryPath, enquiryTopics } from '@/lib/site';
 export const metadata: Metadata = createPageMetadata({
   title: 'Services',
   description:
-    'AI and digital transformation advisory, governance technology, enterprise systems and digital platforms from Skymouse.',
+    'AI and digital transformation advisory, enterprise systems, and managed cloud infrastructure and monitoring by Skymouse.',
   path: '/solutions',
 });
 
@@ -70,13 +70,6 @@ const solutionAreas = [
     description: 'Connect data across operational systems and turn it into reports managers can use.',
     capabilities: ['Data integration and reconciliation', 'Database analysis and optimisation', 'Dashboards and management reporting'],
     action: 'Discuss data and reporting',
-  },
-  {
-    title: 'Managed Open-Source Infrastructure',
-    icon: Server,
-    description: 'Host, integrate and support selected open-source platforms with clear ownership and ongoing maintenance.',
-    capabilities: ['VPS, container and private-cloud hosting', 'Document and collaboration platforms', 'Monitoring, backups and recovery planning'],
-    action: 'Discuss managed infrastructure',
   },
 ];
 
@@ -131,6 +124,14 @@ export default function SolutionsPage() {
             <SolutionCard key={solution.title} {...solution} />
           ))}
         </div>
+      </Section>
+
+      <Section id="managed-infrastructure" className="scroll-mt-28">
+        <SectionHeading
+          title="Managed Open-Source Infrastructure"
+          description="Host, integrate and support selected open-source platforms, including document and collaboration tools, with clear ownership and ongoing maintenance."
+        />
+        <InfrastructureBrands detailed />
       </Section>
 
       <Section>

@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 import { BrandLogo } from '@/components/brand-logo';
 import { Container } from '@/components/container';
-import { advisoryPath, assessmentEnquiryPath, contactLinks, navigation, siteConfig } from '@/lib/site';
+import { advisoryPath, assessmentEnquiryPath, contactLinks, infrastructurePath, navigation, siteConfig } from '@/lib/site';
 
 const footerLink = 'w-fit hover:text-forest hover:underline';
 
@@ -28,13 +28,14 @@ export function SiteFooter() {
               ))}
             </ul>
           </nav>
-          <nav className="grid content-start gap-3" aria-label="Advisory and products">
-            <h2 className="text-sm font-semibold">Advisory and Products</h2>
+          <nav className="grid content-start gap-3" aria-label="Specialist offerings">
+            <h2 className="text-sm font-semibold">Specialist Offerings</h2>
             <ul className="grid gap-2 text-sm text-muted">
               <li><Link href={advisoryPath} className={footerLink}>AI &amp; Digital Transformation Advisory</Link></li>
               <li><Link href={assessmentEnquiryPath} className={footerLink}>Enquire about the assessment</Link></li>
               <li><Link href="/products/konvox" className={footerLink}>Konvox Digital Boards</Link></li>
               <li><Link href="/products/kwikslip" className={footerLink}>Kwikslip</Link></li>
+              <li><Link href={infrastructurePath} className={footerLink}>MouseCloud &amp; MouseWatch</Link></li>
             </ul>
           </nav>
         </div>
