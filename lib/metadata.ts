@@ -8,8 +8,12 @@ type PageMetadataInput = {
   path: string;
 };
 
+export function canonicalUrl(path: string) {
+  return new URL(`${path.replace(/\/+$/, '')}/`, siteConfig.url).href;
+}
+
 export function createPageMetadata({ title, description, path }: PageMetadataInput): Metadata {
-  const canonical = path === '/' ? siteConfig.url : `${siteConfig.url}${path}`;
+  const canonical = canonicalUrl(path);
 
   return {
     title,

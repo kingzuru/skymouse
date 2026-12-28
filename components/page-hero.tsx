@@ -11,6 +11,7 @@ type Action = {
 };
 
 type PageHeroProps = {
+  id?: string;
   eyebrow?: string;
   title: string;
   description: string;
@@ -24,6 +25,7 @@ type PageHeroProps = {
 };
 
 export function PageHero({
+  id,
   eyebrow,
   title,
   description,
@@ -42,8 +44,9 @@ export function PageHero({
 
   return (
     <Section
+      id={id}
       paddingClassName={compact ? 'py-8 sm:py-12 lg:py-16' : undefined}
-      className="relative overflow-hidden"
+      className="relative scroll-mt-28 overflow-hidden"
       tone={tone}
     >
       <InstitutionalGrid className={dark ? 'opacity-100' : 'opacity-80'} />

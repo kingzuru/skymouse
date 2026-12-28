@@ -17,11 +17,14 @@ import { InsightCard } from '@/components/insight-card';
 import { TrustStrip } from '@/components/trust-strip';
 import { createPageMetadata } from '@/lib/metadata';
 
-export const metadata: Metadata = createPageMetadata({
-  title: 'Style Guide',
-  description: 'Temporary component reference for the Sprint 1 Design System.',
-  path: '/style-guide',
-});
+export const metadata: Metadata = {
+  ...createPageMetadata({
+    title: 'Style Guide',
+    description: 'Temporary component reference for the Sprint 1 Design System.',
+    path: '/style-guide',
+  }),
+  robots: { index: false, follow: true },
+};
 
 export default function StyleGuidePage() {
   return (

@@ -33,6 +33,7 @@ export default function HomePage() {
   return (
     <>
       <PageHero
+        id="hero"
         tone="dark"
         eyebrow={siteConfig.footerStatement}
         title="Building Technology. Creating Business Value."
@@ -43,7 +44,7 @@ export default function HomePage() {
         <BotswanaPhoto photo="softwareTeam" priority dark />
       </PageHero>
 
-      <Section>
+      <Section id="features" className="scroll-mt-28">
         <SectionHeading title="Our Products" />
         <div className="mt-8 grid gap-5 md:grid-cols-2">
           {products.map((product) => (
@@ -52,7 +53,7 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section muted>
+      <Section id="services" className="scroll-mt-28" muted>
         <SectionHeading title="Our Capabilities" />
         <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {capabilities.map((capability) => (
@@ -70,7 +71,7 @@ export default function HomePage() {
         </Link>
       </Section>
 
-      <Section>
+      <Section id="about" className="scroll-mt-28">
         <SectionHeading title="Building Solutions That Matter" description="Selected work in governance, property and research." />
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {featuredProjects.map((project) => (
