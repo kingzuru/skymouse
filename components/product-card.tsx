@@ -9,7 +9,7 @@ import type { ProductEntry } from '@/lib/products';
 export function ProductCard({ product }: { product: ProductEntry }) {
   return (
     <Card tone="dark" className="flex h-full flex-col p-6 sm:p-8">
-      <div className="mb-5 inline-flex min-h-16 w-fit max-w-full items-center rounded-lg bg-white px-4 py-2">
+      <div className="mb-5 inline-flex min-h-20 w-fit max-w-full items-center rounded-lg bg-white px-4 py-2">
         <ProductLogo product={product} />
       </div>
       <p className="text-sm font-semibold text-gold">{product.category}</p>

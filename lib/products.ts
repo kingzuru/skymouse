@@ -2,7 +2,7 @@ export type ProductEntry = {
   slug: string;
   name: string;
   category: string;
-  logo?: { src: string; width: number; height: number };
+  logo: { src: string; width: number; height: number };
   summary: string;
   description: string;
   website?: string;
@@ -29,6 +29,7 @@ export const products: ProductEntry[] = [
   {
     slug: 'shha-revenue',
     name: 'SHHA Revenue Management & Intelligence',
+    logo: { src: '/images/products/shha-rms-logo.svg', width: 1800, height: 560 },
     category: 'Council Revenue Management',
     summary: 'Service Levy management, debtor intelligence and reporting for local authorities.',
     description: 'A specialised revenue solution for Self-Help Housing Agency (SHHA) operations. The Service Levy application helps council revenue teams monitor accounts, review arrears and generate reports while supporting continuity with their existing accounting environment.',

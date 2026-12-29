@@ -52,7 +52,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           : isShha ? { href: '/projects/municipal-revenue-and-billing-support', label: 'Read the Case Study' } : { href: contactLinks.kwikslipEnquiry, label: 'Enquire About Kwikslip' }}
       >
         <Card className="flex min-h-28 max-w-sm items-center px-6 py-5">
-          <ProductLogo product={product} />
+          <ProductLogo product={product} detail />
         </Card>
       </PageHero>
       <Section muted>
