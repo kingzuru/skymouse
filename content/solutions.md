@@ -98,7 +98,27 @@ Managed cloud hosting and infrastructure for websites, applications and selected
 
 Infrastructure monitoring to help identify availability issues and expiring SSL certificates, with website and service availability checks, SSL certificate expiry monitoring, and email and Telegram alert notifications.
 
-MouseCloud and MouseWatch are managed service offerings. Enquire with Skymouse to discuss the scope and requirements of either service.
+### MouseDB — Managed Database Service
+
+Database hosting, configuration, performance planning and backup and recovery requirements.
+
+### MouseVault — Backup & Data Protection
+
+Backup strategy, retention planning, protected copies of critical data and recovery procedures.
+
+### MouseStorage — Object & File Storage
+
+Object and file storage design, access controls, storage integration and lifecycle planning.
+
+### MouseDeploy — DevOps & Automation
+
+Build and deployment pipelines, container and environment configuration, release verification and rollback planning.
+
+### MouseAI — Private AI Infrastructure
+
+Private model hosting and infrastructure assessment, data access and security requirements, integration and operational planning.
+
+Enquire with Skymouse to discuss the scope, requirements and availability of each infrastructure service.
 
 ## Data, reporting and integration
 

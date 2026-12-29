@@ -24,7 +24,7 @@ import { assessmentEnquiryPath, enquiryTopics } from '@/lib/site';
 export const metadata: Metadata = createPageMetadata({
   title: 'Services',
   description:
-    'AI and digital transformation advisory, enterprise systems, and managed cloud infrastructure and monitoring by Skymouse.',
+    'AI and digital transformation advisory, enterprise systems, managed cloud, monitoring, data protection, storage, DevOps and private AI infrastructure by Skymouse.',
   path: '/solutions',
 });
 
@@ -128,8 +128,8 @@ export default function SolutionsPage() {
 
       <Section id="managed-infrastructure" className="scroll-mt-28">
         <SectionHeading
-          title="Managed Open-Source Infrastructure"
-          description="Host, integrate and support selected open-source platforms, including document and collaboration tools, with clear ownership and ongoing maintenance."
+          title="Managed Infrastructure"
+          description="Explore Skymouse's cloud, monitoring, database, backup, storage, DevOps and private AI infrastructure services. Scope and availability are confirmed through enquiry."
         />
         <InfrastructureBrands detailed />
       </Section>

@@ -42,6 +42,11 @@ Botswana
 - Managed open-source infrastructure
 - MouseCloud — Cloud & Infrastructure
 - MouseWatch — Infrastructure Monitoring
+- MouseDB — Managed Database Service
+- MouseVault — Backup & Data Protection
+- MouseStorage — Object & File Storage
+- MouseDeploy — DevOps & Automation
+- MouseAI — Private AI Infrastructure
 - Data, reporting and integration
 - Technology strategy and solution design
 - Partnerships and product demonstrations

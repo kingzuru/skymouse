@@ -39,6 +39,11 @@ export const enquiryTopics = {
   kwikslip: 'Kwikslip',
   mousecloud: 'MouseCloud — Cloud & Infrastructure',
   mousewatch: 'MouseWatch — Infrastructure Monitoring',
+  mousedb: 'MouseDB — Managed Database Service',
+  mousevault: 'MouseVault — Backup & Data Protection',
+  mousestorage: 'MouseStorage — Object & File Storage',
+  mousedeploy: 'MouseDeploy — DevOps & Automation',
+  mouseai: 'MouseAI — Private AI Infrastructure',
   partnership: 'Business partnership',
   other: 'Other enquiry',
 } as const;
@@ -46,5 +51,5 @@ export const enquiryTopics = {
 export const assessmentEnquiryPath = '/contact?topic=assessment#enquiry';
 export const advisoryPath = '/solutions#ai-advisory';
 export const infrastructurePath = '/solutions#managed-infrastructure';
-export const infrastructureEnquiryPath = (topic: 'mousecloud' | 'mousewatch') =>
+export const infrastructureEnquiryPath = (topic: Extract<keyof typeof enquiryTopics, `mouse${string}`>) =>
   `/contact?topic=${topic}#enquiry`;
