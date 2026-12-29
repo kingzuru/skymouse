@@ -81,7 +81,7 @@ Technology delivered in real institutional environments.
 
 ### Intro
 
-Our experience includes governance, research, property, municipal revenue and enterprise digital platforms. Each engagement strengthens our understanding of how systems must work beyond the demonstration: with real users, existing processes, legacy data and long-term operational responsibilities.
+Our experience includes governance, research, property, council revenue and enterprise digital platforms. Each engagement strengthens our understanding of how systems must work beyond the demonstration: with real users, existing processes, legacy data and long-term operational responsibilities.
 
 ### RAMDDA
 
@@ -95,7 +95,7 @@ A modern corporate and property portfolio platform designed to present a major p
 
 Board and committee technology developed to improve meeting preparation, controlled access, decision tracking and governance records.
 
-### Municipal revenue systems
+### Council Revenue Systems
 
 Specialised software and database work supporting billing, reporting and revenue-management processes in a local-government environment.
 

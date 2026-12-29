@@ -39,7 +39,7 @@ export default function OpportunitiesPage() {
                 tell us what you want to build and what each partner would contribute.
               </p>
               <div className="mt-5">
-                <Button href={contactLinks.partnership}>Propose a partnership</Button>
+                <Button href={contactLinks.partnership}>Propose a Partnership</Button>
               </div>
             </Card>
           </div>

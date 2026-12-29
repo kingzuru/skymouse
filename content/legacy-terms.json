@@ -1,48 +1,12 @@
 {
-  "title": "Terms of Service",
-  "introduction": "These Terms of Service (\"Terms\") govern your use of Skymouse IT-Consult (\"Company\") website and any related services provided by the Company. By accessing or using our website, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please refrain from using our website.",
+  "title": "Website Terms of Service",
+  "introduction": "These terms describe the use of the Skymouse Holding (Pty) Ltd corporate website. They do not replace the terms of any separately agreed product, service, licence or client engagement.",
   "sections": [
-    {
-      "heading": "Use of Website",
-      "paragraphs": [
-        "1.1. Eligibility: You must be at least 18 years old and have the legal authority to enter into agreements to use our website. By accessing and using the website, you represent and warrant that you meet these eligibility requirements.",
-        "1.2. Permitted Use: You may use the website solely for lawful purposes and in accordance with these Terms. You agree not to use the website in any way that violates applicable laws or regulations or infringes upon the rights of others.",
-        "1.3. User Account: In order to access certain features of our website, you may be required to create a user account. You are responsible for maintaining the confidentiality of your account credentials and agree to accept responsibility for all activities that occur under your account."
-      ]
-    },
-    {
-      "heading": "Intellectual Property",
-      "paragraphs": [
-        "2.1. Ownership: The website and all related content, including but not limited to text, graphics, logos, images, software, and audio/video files, are the property of the Company and are protected by intellectual property laws. You agree not to reproduce, modify, distribute, display, or create derivative works of any material on the website without prior written consent from the Company.",
-        "2.2. Trademarks: All trademarks, service marks, and logos displayed on the website are the property of the Company or their respective owners. Nothing on the website should be construed as granting any license or right to use any trademark without the prior written permission of the Company or the respective owner."
-      ]
-    },
-    {
-      "heading": "Privacy",
-      "paragraphs": [
-        "3.1. Privacy Policy: Your use of the website is subject to our Privacy Policy, which explains how we collect, use, and disclose your personal information. By using our website, you consent to the collection and use of your information as described in our Privacy Policy."
-      ]
-    },
-    {
-      "heading": "Disclaimer of Warranties",
-      "paragraphs": [
-        "4.1. The website and its content are provided on an \"as is\" and \"as available\" basis without any warranties of any kind, either express or implied. The Company does not warrant that the website will be error-free, secure, or uninterrupted, or that any defects will be corrected. You use the website at your own risk.",
-        "4.2. The Company disclaims all warranties, whether express, implied, or statutory, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement."
-      ]
-    },
-    {
-      "heading": "Limitation of Liability",
-      "paragraphs": [
-        "5.1. In no event shall the Company, its directors, officers, employees, or affiliates be liable to you or any third party for any indirect, consequential, incidental, special, or punitive damages arising out of or relating to your use of the website, even if the Company has been advised of the possibility of such damages.",
-        "5.2. To the maximum extent permitted by applicable law, the total liability of the Company, its directors, officers, employees, or affiliates, whether in contract, warranty, tort (including negligence), or otherwise, arising out of or relating to your use of the website shall be limited to the amount you paid, if any, to the Company for the use of the website."
-      ]
-    },
-    {
-      "heading": "Modification and Termination",
-      "paragraphs": [
-        "6.1. The Company reserves the right, in its sole discretion, to modify, suspend, or terminate the website or any part thereof, at any time without notice or liability.",
-        "6.2. These Terms may be modified by the Company from time to time without prior notice. Any changes to these Terms will be effective"
-      ]
-    }
+    { "heading": "Website Information", "paragraphs": ["The website provides general information about our products, services, work and contact channels. Content may change as products and offerings develop. An enquiry or description on this site is not a binding service commitment. Commercial scope, pricing, delivery, support and responsibilities are agreed separately."] },
+    { "heading": "Acceptable Use", "paragraphs": ["Use the website lawfully. Do not attempt to disrupt its operation, gain unauthorised access, transmit harmful material or misuse information or contact channels."] },
+    { "heading": "Intellectual Property", "paragraphs": ["Website content, branding and product marks belong to Skymouse or their respective owners. Rights not expressly granted remain with those owners. References to third-party projects and brands do not transfer ownership or imply endorsement."] },
+    { "heading": "Third-Party Websites", "paragraphs": ["Links are provided for convenience and do not make Skymouse responsible for the content, availability or terms of independently operated websites. Review the relevant notices and agreements before using those services."] },
+    { "heading": "Availability and Accuracy", "paragraphs": ["We aim to keep website information useful and accurate, but availability and details may change. Confirm important requirements with us before relying on information for a business decision. Nothing in these terms is intended to exclude rights or obligations that applicable law does not permit us to exclude."] },
+    { "heading": "Privacy and Contact", "paragraphs": ["Our Website Privacy Notice and Data Protection page explain the handling of personal information and how to make a request. For questions about this website or these terms, email info@skymouse.co.bw."] }
   ]
 }

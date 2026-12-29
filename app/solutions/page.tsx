@@ -34,42 +34,42 @@ const solutionAreas = [
     icon: Compass,
     description: 'Get a clear plan for what to retain, integrate or replace before committing to a technology project.',
     capabilities: ['Discovery and requirements', 'Architecture and integration planning', 'Hosting options and delivery readiness'],
-    action: 'Discuss technology consulting',
+    action: 'Discuss Technology Consulting',
   },
   {
     title: 'Governance Technology',
     icon: ShieldCheck,
     description: 'Give boards and committees a shared record of meeting materials, decisions and follow-up actions.',
     capabilities: ['Board and committee workspaces', 'Controlled board-pack distribution', 'Resolutions and action registers'],
-    action: 'Discuss governance technology',
+    action: 'Discuss Governance Technology',
   },
   {
     title: 'Enterprise Software',
     icon: AppWindow,
     description: 'Build software around the way your teams work when standard tools cannot meet your workflows or controls.',
     capabilities: ['Workflow and case management', 'Revenue, billing and performance systems', 'Data migration and integration'],
-    action: 'Discuss an application',
+    action: 'Discuss an Application',
   },
   {
     title: 'Public-Sector Digital Systems',
     icon: Landmark,
     description: 'Digitise public services and internal processes with records, reporting and institutional oversight built into the design.',
     capabilities: ['Public-service and application portals', 'Regulatory and compliance workflows', 'Programme monitoring and reporting'],
-    action: 'Discuss public-sector systems',
+    action: 'Discuss Public-Sector Systems',
   },
   {
     title: 'Digital Transformation',
     icon: Workflow,
     description: 'Redesign manual processes and build accessible websites and portals your teams can manage.',
     capabilities: ['Workflow digitisation', 'Corporate, property and research platforms', 'Content migration and accessibility'],
-    action: 'Discuss digital transformation',
+    action: 'Discuss Digital Transformation',
   },
   {
     title: 'Business Intelligence',
     icon: ChartNoAxesCombined,
     description: 'Connect data across operational systems and turn it into reports managers can use.',
     capabilities: ['Data integration and reconciliation', 'Database analysis and optimisation', 'Dashboards and management reporting'],
-    action: 'Discuss data and reporting',
+    action: 'Discuss Data and Reporting',
   },
 ];
 
@@ -80,8 +80,8 @@ export default function SolutionsPage() {
         eyebrow="Services"
         title="Technology Designed Around the Way Institutions Work"
         description="Skymouse helps organisations replace fragmented processes, manual controls and disconnected tools with digital systems that improve visibility, accountability and execution."
-        primaryAction={{ href: '/contact', label: 'Discuss your requirements' }}
-        secondaryAction={{ href: '/products', label: 'Explore products' }}
+        primaryAction={{ href: '/contact', label: 'Discuss Your Requirements' }}
+        secondaryAction={{ href: '/products', label: 'Explore Products' }}
       />
 
       <Section muted id="ai-advisory" className="scroll-mt-28">
@@ -97,7 +97,7 @@ export default function SolutionsPage() {
               and systems they rely on, and where process redesign or automation could help.
             </p>
             <Button href={assessmentEnquiryPath} variant="accent" surface="dark" className="mt-6">
-              Enquire about the assessment
+              Enquire About the Assessment
             </Button>
           </div>
           <ul aria-label="Assessment deliverables" className="grid content-center gap-4 text-sm leading-6">
@@ -141,7 +141,7 @@ export default function SolutionsPage() {
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <Card className="p-6">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">
-              Project delivery
+              Project Delivery
             </p>
             <p className="mt-3 text-sm leading-7 text-muted">
               A defined implementation with agreed scope, milestones and acceptance criteria.
@@ -149,7 +149,7 @@ export default function SolutionsPage() {
           </Card>
           <Card className="p-6">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">
-              Managed service
+              Managed Service
             </p>
             <p className="mt-3 text-sm leading-7 text-muted">
               Ongoing hosting, monitoring, support, maintenance and improvement under a service
@@ -162,8 +162,8 @@ export default function SolutionsPage() {
       <CTASection
         title="Discuss Your Requirements"
         description="Tell us which process or system you want to improve."
-        primaryAction={{ href: '/contact', label: 'Discuss your requirements' }}
-        secondaryAction={{ href: '/projects', label: 'See selected work' }}
+        primaryAction={{ href: '/contact', label: 'Discuss Your Requirements' }}
+        secondaryAction={{ href: '/projects', label: 'See Selected Work' }}
       />
     </>
   );

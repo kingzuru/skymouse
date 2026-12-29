@@ -36,6 +36,7 @@ Botswana
 ## Enquiry categories
 
 - Governance and board-management platforms
+- SHHA Revenue Management & Intelligence
 - Enterprise application development
 - Public-sector digital systems
 - Websites and institutional platforms
@@ -53,13 +54,11 @@ Botswana
 
 ## Contact form fields
 
-- Full name
-- Organisation
-- Work email
-- Telephone number
-- Area of interest
+- Full Name
+- Email Address
+- Organisation (optional)
+- Enquiry Topic
 - Brief description of the requirement
-- Preferred contact method
 
 ## Form introduction
 
@@ -67,7 +66,7 @@ Tell us what the organisation is trying to improve, where the current process is
 
 ## Form action
 
-Send enquiry
+Open Email Draft
 
 ## Response statement
 
@@ -89,4 +88,4 @@ Request a demonstration
 
 ## Implementation note
 
-The first static release may use a secure third-party form endpoint or a serverless form handler. Do not expose credentials in the client bundle. Use a direct email link as a graceful fallback.
+The static form prepares a mail draft in the visitor’s email application. The visitor reviews and sends it. Provide the direct email link as a fallback and link the privacy notice.

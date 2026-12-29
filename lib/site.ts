@@ -33,9 +33,10 @@ export const contactLinks = {
 };
 
 export const enquiryTopics = {
-  project: 'Business or technology project',
+  project: 'Business or Technology Project',
   assessment: 'AI Readiness & Business Transformation Assessment',
   konvox: 'Konvox Digital Boards',
+  shha: 'SHHA Revenue Management & Intelligence',
   kwikslip: 'Kwikslip',
   mousecloud: 'MouseCloud — Cloud & Infrastructure',
   mousewatch: 'MouseWatch — Infrastructure Monitoring',
@@ -44,8 +45,8 @@ export const enquiryTopics = {
   mousestorage: 'MouseStorage — Object & File Storage',
   mousedeploy: 'MouseDeploy — DevOps & Automation',
   mouseai: 'MouseAI — Private AI Infrastructure',
-  partnership: 'Business partnership',
-  other: 'Other enquiry',
+  partnership: 'Business Partnership',
+  other: 'Other Enquiry',
 } as const;
 
 export const assessmentEnquiryPath = '/contact?topic=assessment#enquiry';
@@ -53,3 +54,5 @@ export const advisoryPath = '/solutions#ai-advisory';
 export const infrastructurePath = '/solutions#managed-infrastructure';
 export const infrastructureEnquiryPath = (topic: Extract<keyof typeof enquiryTopics, `mouse${string}`>) =>
   `/contact?topic=${topic}#enquiry`;
+
+export const shhaEnquiryPath = '/contact?topic=shha#enquiry';

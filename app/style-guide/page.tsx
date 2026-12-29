@@ -30,11 +30,11 @@ export default function StyleGuidePage() {
   return (
     <>
       <PageHero
-        eyebrow="Style guide"
+        eyebrow="Style Guide"
         title="Sprint 1 Design System"
         description="A temporary reference page showing the reusable interface primitives created for the brand system."
-        primaryAction={{ href: '/contact', label: 'Primary button' }}
-        secondaryAction={{ href: '/solutions', label: 'Secondary button', variant: 'secondary' }}
+        primaryAction={{ href: '/contact', label: 'Primary Button' }}
+        secondaryAction={{ href: '/solutions', label: 'Secondary Button', variant: 'secondary' }}
       >
         <div className="rounded-3xl border border-border bg-muted p-6">
           <BrandLogo variant="full" />
@@ -109,11 +109,11 @@ export default function StyleGuidePage() {
       </Section>
 
       <CTASection
-        eyebrow="Call to action"
+        eyebrow="Call to Action"
         title="Temporary System Reference"
         description="This page exists for Sprint 1 review only and will be removed or replaced when the final page compositions are built."
-        primaryAction={{ href: '/contact', label: 'Discuss a project' }}
-        secondaryAction={{ href: '/', label: 'Back to home' }}
+        primaryAction={{ href: '/contact', label: 'Discuss a Project' }}
+        secondaryAction={{ href: '/', label: 'Back to Home' }}
       />
     </>
   );

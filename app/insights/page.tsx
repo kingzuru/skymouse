@@ -25,12 +25,12 @@ export default function InsightsPage() {
         title="Thinking Beyond Software Delivery"
         description="Technology decisions shape how institutions govern, preserve knowledge, manage risk and serve people. Skymouse Insights examines the practical questions behind digital transformation, governance technology, open source and institutional capability."
         primaryAction={{ href: '/contact', label: 'Talk to Skymouse' }}
-        secondaryAction={{ href: '/solutions', label: 'Explore solutions' }}
+        secondaryAction={{ href: '/solutions', label: 'Explore Solutions' }}
       />
 
       <Section>
         <SectionHeading
-          eyebrow="Editorial themes"
+          eyebrow="Editorial Themes"
           title="Questions That Matter to Institutions"
           description="The articles are designed to be understandable to executives, governance professionals and technical readers."
         />
@@ -46,8 +46,8 @@ export default function InsightsPage() {
                 {readingTime(insight.summary.split(/\s+/).length + insight.lead.split(/\s+/).length)} min read
               </p>
               <div className="mt-5">
-                <Link href={`/insights/${insight.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-forest underline" aria-label={`Read article: ${insight.title}`}>
-                  Read article
+                <Link href={`/insights/${insight.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-forest underline" aria-label={`Read Article: ${insight.title}`}>
+                  Read Article
                 </Link>
               </div>
             </Card>
@@ -57,14 +57,14 @@ export default function InsightsPage() {
 
       <Section muted>
         <SectionHeading
-          eyebrow="Publishing standard"
+          eyebrow="Publishing Standard"
           title="Our Editorial Approach"
           description="Begin with a clear institutional problem, use practical examples rather than empty technology language, and end with an intelligent conclusion or practical principle."
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <Card className="p-6">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">
-              What the articles do
+              What the Articles Do
             </p>
             <p className="mt-3 text-sm leading-7 text-muted">
               They examine governance, open source, systems thinking and digital transformation in
@@ -73,7 +73,7 @@ export default function InsightsPage() {
           </Card>
           <Card className="p-6">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">
-              What they avoid
+              What They Avoid
             </p>
             <p className="mt-3 text-sm leading-7 text-muted">
               Exaggerated claims, sales language and content that reads like a brochure rather than
@@ -86,7 +86,7 @@ export default function InsightsPage() {
             Follow Skymouse
           </Button>
           <Button href="/projects" variant="secondary">
-            See project evidence
+            See Project Evidence
           </Button>
         </div>
       </Section>
@@ -95,8 +95,8 @@ export default function InsightsPage() {
         eyebrow="Ideas"
         title="Ideas That Improve Decisions"
         description="Follow Skymouse for practical thinking on governance, institutional technology and digital independence."
-        primaryAction={{ href: '/contact', label: 'Get in touch' }}
-        secondaryAction={{ href: '/about', label: 'Learn about Skymouse' }}
+        primaryAction={{ href: '/contact', label: 'Get in Touch' }}
+        secondaryAction={{ href: '/about', label: 'Learn About Skymouse' }}
       />
     </>
   );

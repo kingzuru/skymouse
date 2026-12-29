@@ -62,8 +62,8 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
         eyebrow={insight.category}
         title={insight.title}
         description={insight.summary}
-        primaryAction={{ href: '/contact', label: 'Discuss this topic' }}
-        secondaryAction={{ href: '/insights', label: 'Back to insights' }}
+        primaryAction={{ href: '/contact', label: 'Discuss This Topic' }}
+        secondaryAction={{ href: '/insights', label: 'Back to Insights' }}
       />
 
       <Section>
@@ -88,7 +88,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
 
       <Section muted>
         <SectionHeading
-          eyebrow="Related insights"
+          eyebrow="Related Insights"
           title="Continue the Conversation"
           description="Related articles keep the editorial section connected without becoming a content farm."
         />
@@ -99,8 +99,8 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
               <h3 className="mt-3 text-lg font-semibold text-ink">{item.title}</h3>
               <p className="mt-3 text-sm leading-7 text-muted">{item.summary}</p>
               <div className="mt-5">
-                <Link href={`/insights/${item.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-forest underline" aria-label={`Read article: ${item.title}`}>
-                  Read article
+                <Link href={`/insights/${item.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-forest underline" aria-label={`Read Article: ${item.title}`}>
+                  Read Article
                 </Link>
               </div>
             </Card>
@@ -117,11 +117,11 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
       </Section>
 
       <CTASection
-        eyebrow="Practical thinking"
+        eyebrow="Practical Thinking"
         title="Ideas That Improve Decisions"
         description="Follow Skymouse for practical thinking on governance, institutional technology and digital independence."
-        primaryAction={{ href: '/contact', label: 'Get in touch' }}
-        secondaryAction={{ href: '/projects', label: 'See project evidence' }}
+        primaryAction={{ href: '/contact', label: 'Get in Touch' }}
+        secondaryAction={{ href: '/projects', label: 'See Project Evidence' }}
       />
     </>
   );

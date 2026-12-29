@@ -139,7 +139,7 @@ export function InfrastructureBrands({ detailed = false }: { detailed?: boolean 
               href={detailed ? infrastructureEnquiryPath(brand.slug) : `/solutions#${brand.slug}`}
               className="flex min-h-11 items-center justify-between gap-3 border-t border-border pt-2 text-sm font-semibold text-forest underline underline-offset-4"
             >
-              {detailed ? `Enquire about ${brand.name}` : `Explore ${brand.name}`}
+              {detailed ? `Enquire About ${brand.name}` : `Explore ${brand.name}`}
               <ArrowRight size={16} className="shrink-0" aria-hidden="true" />
             </Link>
           </div>
