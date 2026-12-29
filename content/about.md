@@ -82,3 +82,12 @@ We are best suited to organisations that need a serious technology partner rathe
 ## Closing statement
 
 The market has many companies that can build a feature. Skymouse is building the capability to understand the institution, create the system and remain accountable for whether it works.
+
+
+## 2027 Website Narrative
+
+**People. Ideas. Technology. Partnerships.**
+
+Founded in Botswana in 2009, Skymouse brings together Product & Technology Leadership, Engineering & Innovation, Business & Transformation, and Specialist Partnerships. These describe capability areas rather than permanent departments or named team members. Phemelo Khetho leads product and technology direction; the founder-led company works with a trusted core and specialist project-based partners.
+
+Enterprise experience includes Konvox Digital Boards, SHHA Revenue Management & Intelligence and Kwikslip. The company combines products, enterprise systems, digital transformation and infrastructure with long-term accountability and ownership.

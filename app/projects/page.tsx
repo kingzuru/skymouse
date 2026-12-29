@@ -7,7 +7,7 @@ import { projects } from '@/lib/portfolio';
 
 export const metadata = createPageMetadata({
   title: 'Our Work',
-  description: 'Selected Skymouse work across governance, research, property and enterprise platforms.',
+  description: 'Selected Skymouse work across governance, council revenue, research, property and enterprise platforms.',
   path: '/projects',
 });
 
@@ -17,9 +17,9 @@ export default function ProjectsPage() {
       <PageHero
         eyebrow="Our Work"
         title="Selected Case Studies"
-        description="See how Skymouse builds and supports software for governance, research, property and enterprise operations."
+        description="See how Skymouse builds and supports software for governance, council revenue, research, property and enterprise operations."
         compact
-        primaryAction={{ href: '/contact', label: 'Discuss a project' }}
+        primaryAction={{ href: '/contact', label: 'Discuss a Project' }}
       />
       <Section muted>
         <SectionHeading title="Project Portfolio" />

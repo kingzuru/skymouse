@@ -12,7 +12,7 @@ export const insights: InsightEntry[] = [
   {
     slug: 'governance-needs-a-system-of-record',
     title: 'Governance Needs a System of Record',
-    category: 'Governance as an operating system',
+    category: 'Governance as an Operating System',
     summary:
       'Boards produce more than meeting minutes. They produce decisions, obligations, risks, approvals and institutional history.',
     lead:
@@ -27,7 +27,7 @@ export const insights: InsightEntry[] = [
   {
     slug: 'open-source-is-strategic-freedom',
     title: 'Open Source Is Not Free Software. It Is Strategic Freedom.',
-    category: 'Open source and institutional independence',
+    category: 'Open Source and Institutional Independence',
     summary:
       'The value of open source is not merely avoiding licence fees. Its deeper value can include portability, transparency, local capability and integration freedom.',
     lead:
@@ -43,7 +43,7 @@ export const insights: InsightEntry[] = [
   {
     slug: 'website-is-not-digital-transformation',
     title: 'The Website Is No Longer the Digital Transformation',
-    category: 'Public-sector digital transformation',
+    category: 'Public-Sector Digital Transformation',
     summary:
       'Many organisations still treat a new website as evidence of digital transformation. That distinction is too shallow.',
     lead:
@@ -58,7 +58,7 @@ export const insights: InsightEntry[] = [
   {
     slug: 'stop-replacing-systems-that-still-work',
     title: 'Stop Replacing Systems That Still Work',
-    category: 'From projects to platforms',
+    category: 'From Projects to Platforms',
     summary:
       'There is a tendency to prescribe complete replacement before understanding a useful legacy system.',
     lead:
@@ -73,7 +73,7 @@ export const insights: InsightEntry[] = [
   {
     slug: 'african-technology-companies-must-build-leverage',
     title: 'African Technology Companies Must Build Leverage',
-    category: 'Building systems for African institutions',
+    category: 'Building Systems for African Institutions',
     summary:
       'Custom software firms remain trapped when every project begins from zero. Reusable capability creates leverage.',
     lead:

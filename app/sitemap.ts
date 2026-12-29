@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     ...navigation.map((item) => item.href),
     '/privacy',
+    '/data-protection',
     '/insights',
     '/site/terms-of-service',
     '/blog',

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
 import { CTASection } from '@/components/cta-section';
+import { ProjectVisual } from '@/components/project-visual';
 import { PageHero } from '@/components/page-hero';
 import { Section } from '@/components/section';
 import { SectionHeading } from '@/components/section-heading';
@@ -46,6 +47,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
     notFound();
   }
 
+  const isShha = project.slug === 'municipal-revenue-and-billing-support';
+
   return (
     <>
       <script
@@ -56,13 +59,15 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         eyebrow={project.sector}
         title={project.title}
         description={project.summary}
-        primaryAction={{ href: '/contact', label: 'Discuss a similar system' }}
-        secondaryAction={{ href: '/projects', label: 'Back to projects' }}
-      />
+        primaryAction={isShha ? { href: '/products/shha-revenue', label: 'Explore SHHA Revenue' } : { href: '/contact', label: 'Discuss a Similar System' }}
+        secondaryAction={{ href: '/projects', label: 'Back to Projects' }}
+      >
+        <div className="overflow-hidden rounded-2xl border border-border shadow-soft"><ProjectVisual project={project} detail /></div>
+      </PageHero>
 
       <Section>
         <SectionHeading
-          eyebrow="Project summary"
+          eyebrow="Project Summary"
           title="Problem, Intervention and Outcome"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-3">
@@ -71,7 +76,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             <p className="mt-3 text-sm leading-7 text-muted">{project.intervention}</p>
           </Card>
           <Card className="p-6">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">Delivery type</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-green">Delivery Type</p>
             <p className="mt-3 text-sm leading-7 text-muted">{project.deliveryType}</p>
           </Card>
           <Card className="p-6">
@@ -83,7 +88,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
       <Section muted>
         <SectionHeading
-          eyebrow="Skymouse contribution"
+          eyebrow="Skymouse Contribution"
           title="Skymouse’s Role"
         />
         <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.72fr)]">
@@ -101,20 +106,20 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button href="/contact" variant="primary">
-            Discuss a similar engagement
+            Discuss a Similar Engagement
           </Button>
           <Button href="/projects" variant="secondary">
-            View all projects
+            View All Projects
           </Button>
         </div>
       </Section>
 
       <CTASection
-        eyebrow="Next step"
+        eyebrow="Next Step"
         title="Discuss a Similar Project"
         description="Skymouse can help determine what should be configured, integrated, built or left alone."
-        primaryAction={{ href: '/contact', label: 'Start a conversation' }}
-        secondaryAction={{ href: '/solutions', label: 'Review solutions' }}
+        primaryAction={{ href: '/contact', label: 'Start a Conversation' }}
+        secondaryAction={{ href: '/solutions', label: 'Review Solutions' }}
       />
     </>
   );

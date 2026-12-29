@@ -22,7 +22,7 @@ module.exports = {
         soft: '0 20px 45px -30px rgba(31, 41, 51, 0.35)',
       },
       maxWidth: {
-        site: '72rem',
+        site: '96rem',
       },
     },
   },

@@ -37,7 +37,7 @@ Use supporting colours only to create hierarchy around the logo palette.
 | `surface-muted` | `#F5F7F6` | Alternating sections and card backgrounds |
 | `surface-green` | `#EAF4EE` | Soft green feature panels |
 | `border` | `#D9E1DC` | Borders and dividers |
-| `text-muted` | `#5E6B64` | Secondary text |
+| `text-muted` | `#43524A` | Secondary text |
 | `forest-deep` | `#063F20` | Dark hero/footer variation |
 | `orange-soft` | `#FFF1E7` | Orange callout background |
 | `gold-soft` | `#F8F2DD` | Gold callout background |
@@ -69,7 +69,7 @@ Recommended hierarchy:
 Guidelines:
 
 - Keep display headings compact and authoritative.
-- Use sentence case for headings rather than writing everything in uppercase.
+- Use Title Case for headings and action labels where appropriate. Keep prose in sentence case, preserve brand casing, and avoid overusing capitals.
 - Reserve uppercase with wider tracking for small labels, eyebrow text and navigation metadata.
 - Keep body copy readable, with a maximum line length around 68–74 characters.
 
@@ -263,7 +263,7 @@ Suggested semantic variables:
   --surface-muted: #f5f7f6;
   --surface-green: #eaf4ee;
   --border: #d9e1dc;
-  --text-muted: #5e6b64;
+  --text-muted: #43524a;
   --forest-deep: #063f20;
 }
 ```

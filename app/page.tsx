@@ -40,14 +40,14 @@ export default function HomePage() {
         title="Building Technology. Creating Business Value."
         description={siteConfig.description}
         primaryAction={{ href: '/products', label: 'Explore Our Products', variant: 'accent' }}
-        secondaryAction={{ href: '/opportunities', label: 'Work With Us' }}
+        secondaryAction={{ href: '/opportunities', label: 'Work with Us' }}
       >
-        <BotswanaPhoto photo="softwareTeam" priority dark />
+        <BotswanaPhoto photo="softwareTeam" priority />
       </PageHero>
 
       <Section id="features" className="scroll-mt-28">
         <SectionHeading title="Our Products" />
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
+        <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {products.map((product) => (
             <ProductCard key={product.slug} product={product} />
           ))}
@@ -68,7 +68,7 @@ export default function HomePage() {
           ))}
         </div>
         <Link href="/solutions" className="mt-6 inline-block font-semibold text-green underline underline-offset-4">
-          Explore our services
+          Explore Our Services
         </Link>
       </Section>
 
@@ -81,8 +81,8 @@ export default function HomePage() {
       </Section>
 
       <Section id="about" className="scroll-mt-28">
-        <SectionHeading title="Building Solutions That Matter" description="Selected work in governance, property and research." />
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
+        <SectionHeading title="Building Solutions That Matter" description="Selected work in governance, council revenue, property and research." />
+        <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
           {featuredProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
           ))}
@@ -97,7 +97,7 @@ export default function HomePage() {
       <CTASection
         title="Build the Future with Us"
         description="Explore career, consulting and business partnership opportunities at Skymouse."
-        primaryAction={{ href: '/opportunities', label: 'View opportunities' }}
+        primaryAction={{ href: '/opportunities', label: 'View Opportunities' }}
       />
     </>
   );

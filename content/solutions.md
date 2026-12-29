@@ -56,7 +56,7 @@ Public institutions operate under specific governance, reporting, procurement, a
 - Public-service portals
 - Regulatory and compliance workflows
 - Programme and project monitoring
-- Municipal and revenue-process support
+- Council revenue-process support
 - Digital registers and records
 - Executive and statutory reporting
 

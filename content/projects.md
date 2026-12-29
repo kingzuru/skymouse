@@ -82,28 +82,32 @@ A board and committee management platform designed to improve meeting preparatio
 
 Konvox moves governance activity away from fragmented email and file-sharing practices toward a structured institutional system of record.
 
-## Municipal Revenue and Billing Support
+## Council Revenue Management & Billing Support
 
 ### Sector
 
-Local government
+Local Government
 
 ### Summary
 
-Specialised software and database support for municipal billing, reporting and revenue-management processes integrated with an existing accounting environment.
+SHHA revenue management, billing continuity, debtor intelligence and reporting for council and local authority operations. The dedicated desktop application covers Service Levy. The broader engagement supports SHHA Turnkey Housing, Building Materials Loan and other revenue processes, including Microsoft Dynamics GP integration.
 
-### Skymouse contribution
+### Skymouse Contribution
 
+- Dedicated Service Levy account management, debtor registers and statements
 - SQL Server procedure analysis and remediation
 - Billing-batch recovery and generation
-- Distribution-account validation
-- Management and ward-level reporting
-- Legacy-system integration support
+- Distribution-account validation and Dynamics GP integration
+- Dedicated management reporting for debtor balances, collections, recovery, ward-level performance and statistical reporting
 - Operational troubleshooting and continuity
 
 ### Value
 
-The work supports the recovery and continuation of important revenue processes without forcing the institution to abandon an accounting platform that remains useful.
+The work supports continued revenue operations, reporting and debtor visibility while preserving the value of the existing accounting platform. The application and the broader engagement are distinct in scope.
+
+### Visual Assets
+
+Use approved, anonymised application screenshots only. Until those are supplied, the portfolio uses a labelled workflow preview.
 
 ## Institutional Performance Platform
 

@@ -79,7 +79,7 @@ export function SiteHeader() {
           {navLinks(false)}
         </nav>
         <Button href="/contact#enquiry" variant="accent" className="hidden whitespace-nowrap px-5 xl:inline-flex">
-          Discuss a project
+          Discuss a Project
         </Button>
         <button
           ref={menuButton}
@@ -106,7 +106,7 @@ export function SiteHeader() {
           </nav>
           <div className="mt-3 grid gap-3 border-t border-border py-3">
             <Button href="/contact#enquiry" variant="accent" onClick={() => setMobileOpen(false)}>
-              Discuss a project
+              Discuss a Project
             </Button>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-forest">
               <a href={contactLinks.phone} className="underline">{siteConfig.phone}</a>

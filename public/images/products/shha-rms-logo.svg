@@ -1,0 +1,82 @@
+<svg width="1800" height="560" viewBox="0 0 1800 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">SHHA RMS Logo</title>
+  <desc id="desc">Horizontal logo lockup for SHHA RMS Revenue Management System with grid, housing and collections icon, and tagline From Billing to Better Collections.</desc>
+
+  <defs>
+    <linearGradient id="blueStrong" x1="70" y1="70" x2="230" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#18A8FF"/>
+      <stop offset="1" stop-color="#0057D9"/>
+    </linearGradient>
+    <linearGradient id="blueSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFE1FF"/>
+      <stop offset="1" stop-color="#73B6F2"/>
+    </linearGradient>
+    <linearGradient id="bluePale" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F8FC"/>
+      <stop offset="1" stop-color="#D9EAF7"/>
+    </linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#879AB0"/>
+      <stop offset="1" stop-color="#50667E"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#073A86"/>
+      <stop offset="1" stop-color="#061A3D"/>
+    </linearGradient>
+    <linearGradient id="charcoal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3D5061"/>
+      <stop offset="1" stop-color="#142333"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F7F5"/>
+      <stop offset="1" stop-color="#D7D9DA"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#0B1F33" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1800" height="560" fill="#FFFFFF"/>
+
+  <!-- Icon grid -->
+  <g transform="translate(90 100)" filter="url(#tileShadow)">
+    <rect x="0" y="0" width="128" height="128" rx="22" fill="url(#blueStrong)"/>
+    <rect x="154" y="0" width="128" height="128" rx="22" fill="url(#bluePale)"/>
+    <rect x="308" y="0" width="128" height="128" rx="22" fill="url(#blueSoft)"/>
+
+    <rect x="0" y="154" width="128" height="128" rx="22" fill="url(#blueSoft)"/>
+    <rect x="154" y="154" width="128" height="128" rx="22" fill="url(#blueStrong)"/>
+    <rect x="308" y="154" width="128" height="128" rx="22" fill="url(#slate)"/>
+
+    <rect x="0" y="308" width="128" height="128" rx="22" fill="url(#navy)"/>
+    <rect x="154" y="308" width="128" height="128" rx="22" fill="url(#silver)"/>
+    <rect x="308" y="308" width="128" height="128" rx="22" fill="url(#charcoal)"/>
+
+    <!-- Centre housing + collections symbol -->
+    <path d="M188 222L218 192L248 222" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M196 219V252H236V219" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="194" y="241" width="14" height="14" rx="3" fill="#FFFFFF"/>
+    <rect x="216" y="241" width="14" height="14" rx="3" fill="#FFFFFF"/>
+    <rect x="194" y="263" width="14" height="14" rx="3" fill="#FFFFFF"/>
+    <rect x="216" y="263" width="14" height="14" rx="3" fill="#FFFFFF"/>
+    <rect x="242" y="262" width="9" height="18" rx="2" fill="#BFE1FF"/>
+    <rect x="258" y="248" width="9" height="32" rx="2" fill="#D7ECFF"/>
+    <rect x="274" y="228" width="9" height="52" rx="2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Divider -->
+  <rect x="590" y="92" width="5" height="396" rx="2.5" fill="#0068E8"/>
+
+  <!-- Wordmark -->
+  <g transform="translate(660 104)">
+    <text x="0" y="112" fill="#061A3D" font-family="Kimberley, Orbitron, Eurostile, 'Arial Black', Arial, sans-serif" font-size="128" font-weight="900" letter-spacing="3">SHHA</text>
+    <text x="570" y="112" fill="#0068E8" font-family="Kimberley, Orbitron, Eurostile, 'Arial Black', Arial, sans-serif" font-size="128" font-weight="900" letter-spacing="3">RMS</text>
+
+    <text x="3" y="202" fill="#2D3B4A" font-family="Montserrat, Inter, Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="15">REVENUE MANAGEMENT SYSTEM</text>
+
+    <rect x="0" y="250" width="1080" height="7" rx="3.5" fill="#0068E8"/>
+
+    <text x="0" y="344" fill="#061A3D" font-family="Montserrat, Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="0">From Billing to </text>
+    <text x="456" y="344" fill="#0068E8" font-family="Montserrat, Inter, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="0">Better Collections.</text>
+  </g>
+</svg>

@@ -65,6 +65,16 @@ Konvox is being developed as more than a meeting portal. Its long-term purpose i
 
 Request a Konvox demonstration
 
+## SHHA Revenue Management & Intelligence
+
+The second product in the portfolio, following Konvox, supports council revenue teams working with Self-Help Housing Agency (SHHA) operations. Its dedicated Service Levy desktop application provides account, debtor, statement, arrears and reporting workflows through established SQL Server data. The wider engagement includes Turnkey Housing, Building Materials Loan, Microsoft Dynamics GP integration and revenue reporting; these are not presented as all being in the current desktop application.
+
+Discuss SHHA Revenue through Skymouse's enquiry page.
+
+## Kwikslip
+
+Business management software in development for Botswana small businesses, covering customers, quotations, invoicing, receipts, statements and outstanding balances.
+
 ## Digital signing and approval platform
 
 ### Product statement
