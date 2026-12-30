@@ -49,8 +49,11 @@ jobs:
           set -eu
           scan_dir="$(mktemp -d)"
           trap 'sudo rm -rf "$scan_dir"' EXIT
-          mkdir "$scan_dir/cache"
+          # The capability-dropped scanner runs as UID 0 and cannot override host DAC permissions.
+          sudo install -d -m 0700 -o 0 -g 0 "$scan_dir/cache"
           docker image save --platform linux/amd64 skymouse-ci:${{ github.sha }} -o "$scan_dir/runtime.tar"
+          sudo chown 0:0 "$scan_dir/runtime.tar"
+          sudo chmod 0400 "$scan_dir/runtime.tar"
           docker run --rm --cap-drop ALL --security-opt no-new-privileges --read-only \
             --tmpfs /tmp:rw,nosuid,nodev,size=512m \
             --mount type=bind,source="$scan_dir/cache",target=/root/.cache/trivy \
