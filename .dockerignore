@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+.next
+.next-dev
+out
+coverage
+**/.env*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/npm-debug.log*

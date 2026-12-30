@@ -31,3 +31,25 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Build and smoke-test pinned runtime
+        run: |
+          set -eu
+          docker build --platform linux/amd64 -t skymouse-ci:${{ github.sha }} .
+          docker run --rm -d --name skymouse-ci -p 127.0.0.1:18080:80 skymouse-ci:${{ github.sha }}
+          trap 'docker rm -f skymouse-ci >/dev/null 2>&1 || true' EXIT
+          curl --fail --silent --show-error --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:18080/ >/dev/null
+          sh deploy/verify-runtime.sh skymouse-ci http://127.0.0.1:18080
+
+      - name: Block high and critical runtime vulnerabilities
+        run: |
+          set -eu
+          scan_dir="$(mktemp -d)"
+          trap 'rm -rf "$scan_dir"' EXIT
+          docker image save skymouse-ci:${{ github.sha }} -o "$scan_dir/runtime.tar"
+          docker run --rm --cap-drop ALL --security-opt no-new-privileges --read-only \
+            --tmpfs /tmp:rw,nosuid,nodev,size=512m \
+            --tmpfs /root/.cache/trivy:rw,nosuid,nodev,size=1024m \
+            --mount type=bind,source="$scan_dir/runtime.tar",target=/scan/runtime.tar,readonly \
+            aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 \
+            image --input /scan/runtime.tar --scanners vuln --severity HIGH,CRITICAL --exit-code 1 --timeout 5m
