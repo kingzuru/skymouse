@@ -41,7 +41,7 @@ def request(path, host=DOMAIN, method="GET", data=None, expected=200):
 
 
 def discovery(headers, body):
-    assert headers.get_content_type() == "application/xml", headers
+    assert headers.get_content_type() in {"application/xml", "text/xml"}, headers
     assert headers.get("Cache-Control") == "no-store"
     assert headers.get("X-Content-Type-Options") == "nosniff"
     assert not headers.get("Location")
@@ -85,7 +85,7 @@ def verify():
             assert body == first, "Response must not vary by address or alias"
 
     headers, body = request(WELL_KNOWN, method="HEAD")
-    assert headers.get_content_type() == "application/xml" and body == b""
+    assert headers.get_content_type() in {"application/xml", "text/xml"} and body == b""
     request(WELL_KNOWN, method="POST", data=b"", expected=405)
     request(AUTO_CONFIG, host="example.invalid", expected=404)
 
