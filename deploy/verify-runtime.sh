@@ -25,3 +25,5 @@ code="$(curl --silent --show-error --max-time 15 --output "$body" --write-out '%
 printf '%s %s\n' "$code" /runtime-verification-missing/
 test "$code" = 404
 grep -q 'Page Not Found' "$body"
+
+python3 "$(dirname "$0")/verify-mail-discovery.py" "$origin"
